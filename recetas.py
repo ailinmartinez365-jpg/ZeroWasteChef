@@ -464,6 +464,7 @@ recetas = [
             "Por ultimo servir las papas y cubrir con la salsa boloñesa, decorar con queso parmesano y hojas de albahaca."
         ],
         "categoria": "Comida"
+        "subcategoría": "Desayuno", "Cena"
     },
     {
         "nombre": "Huevos con tomate",
