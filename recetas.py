@@ -2352,6 +2352,396 @@ recetas = [
     ],
     "categoria": "Comida",
     "subcategoria": "Cena"
-}
+},
+    {
+        "nombre": "Sopa de Cebolla Gratinada",
+        "ingredientes": [
+            "3 cebollas grandes",
+            "1 cucharada de mantequilla",
+            "1 cucharada de aceite",
+            "4 tazas de caldo de res o verduras",
+            "1/2 taza de vino blanco (opcional)",
+            "4 rebanadas de pan",
+            "1 taza de queso rallado",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 50,
+        "nivel": "Intermedio",
+        "descripcion": "Sopa tradicional de cebolla caramelizada, cubierta con pan tostado y queso gratinado.",
+        "instrucciones": [
+            "Corta las cebollas en rebanadas finas.",
+            "Calienta la mantequilla y el aceite en una olla. Agrega la cebolla y cocina a fuego bajo hasta que esté dorada y caramelizada.",
+            "Añade el vino blanco o un poco de caldo para desglasar la olla.",
+            "Incorpora el resto del caldo, sazona con sal y pimienta y cocina durante 20 minutos.",
+            "Sirve la sopa en recipientes resistentes al calor, coloca una rebanada de pan y queso encima.",
+            "Gratina en el horno hasta que el queso esté derretido y dorado."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Crema de Cebolla y Papa",
+        "ingredientes": [
+            "2 cebollas medianas",
+            "3 papas medianas",
+            "2 dientes de ajo",
+            "4 tazas de caldo de verduras o pollo",
+            "1 taza de leche",
+            "1 cucharada de mantequilla",
+            "Sal y pimienta al gusto",
+            "Crutones o cebollín para decorar"
+        ],
+        "tiempo": 35,
+        "nivel": "Principiante",
+        "descripcion": "Crema suave y reconfortante de cebolla y papa, con una textura tersa y cremosa.",
+        "instrucciones": [
+            "Pela y corta las papas en cubos. Rebana las cebollas y pica el ajo.",
+            "Derrite la mantequilla en una olla y sofríe la cebolla con el ajo.",
+            "Agrega las papas y el caldo. Cocina hasta que las papas estén suaves.",
+            "Retira del fuego y deja enfriar un poco antes de licuar.",
+            "Licúa hasta obtener una mezcla homogénea.",
+            "Regresa la crema a la olla, incorpora la leche y calienta a fuego bajo.",
+            "Sazona con sal y pimienta y sirve con crutones o cebollín."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Cebolla Caramelizada al Balsámico",
+        "ingredientes": [
+            "3 cebollas grandes",
+            "2 cucharadas de aceite de oliva o mantequilla",
+            "2 cucharadas de vinagre balsámico",
+            "1 cucharadita de azúcar o miel (opcional)",
+            "Sal al gusto"
+        ],
+        "tiempo": 35,
+        "nivel": "Principiante",
+        "descripcion": "Acompañamiento de cebolla suave, brillante y ligeramente dulce, ideal para carnes, hamburguesas, quesos o tostadas.",
+        "instrucciones": [
+            "Corta las cebollas en rebanadas finas.",
+            "Calienta el aceite o la mantequilla en una sartén.",
+            "Agrega las cebollas y una pizca de sal.",
+            "Cocina a fuego bajo, moviendo ocasionalmente, hasta que estén suaves y doradas.",
+            "Añade el vinagre balsámico y el azúcar o miel si deseas un sabor más dulce.",
+            "Cocina unos minutos más hasta que el líquido se reduzca y la cebolla quede brillante."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Otros"
+    },
+    {
+        "nombre": "Guisado de Cebolla con Chiles y Papas",
+        "ingredientes": [
+            "2 cebollas grandes",
+            "2 papas medianas",
+            "2 chiles jalapeños, serranos o poblanos",
+            "2 cucharadas de aceite",
+            "1/2 cucharadita de comino",
+            "1/2 cucharadita de paprika",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 30,
+        "nivel": "Principiante",
+        "descripcion": "Guisado casero y rendidor de cebolla, papas y chiles, perfecto como acompañamiento o relleno de tacos.",
+        "instrucciones": [
+            "Pela las papas y córtalas en cubos pequeños.",
+            "Corta las cebollas en juliana y los chiles en tiras.",
+            "Calienta el aceite en una sartén y cocina las papas hasta que comiencen a suavizarse.",
+            "Agrega la cebolla y los chiles.",
+            "Sazona con comino, paprika, sal y pimienta.",
+            "Cocina a fuego medio, moviendo ocasionalmente, hasta que las papas estén suaves y las verduras doradas."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Caldo Aromático de Cebolla, Ajo y Hierbas",
+        "ingredientes": [
+            "2 cebollas medianas",
+            "3 dientes de ajo",
+            "5 tazas de caldo de verduras o pollo",
+            "1 hoja de laurel",
+            "1 cucharadita de tomillo",
+            "2 cucharadas de perejil picado",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 30,
+        "nivel": "Principiante",
+        "descripcion": "Caldo ligero y reconfortante con cebolla, ajo y hierbas aromáticas.",
+        "instrucciones": [
+            "Corta las cebollas en rebanadas y pica el ajo.",
+            "Coloca el caldo en una olla y agrega la cebolla, el ajo y la hoja de laurel.",
+            "Incorpora el tomillo, sal y pimienta.",
+            "Cocina a fuego medio durante 20 minutos para integrar los sabores.",
+            "Retira la hoja de laurel y agrega el perejil picado.",
+            "Sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Aros de Cebolla Crujientes",
+        "ingredientes": [
+            "2 cebollas grandes",
+            "1 taza de harina",
+            "2 huevos",
+            "1/2 taza de leche",
+            "1 taza de pan molido o panko",
+            "1 cucharadita de paprika",
+            "Sal y pimienta al gusto",
+            "Aceite suficiente para freír"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Aros de cebolla empanizados y dorados, crujientes por fuera y suaves por dentro.",
+        "instrucciones": [
+            "Corta las cebollas en rodajas gruesas y separa los aros.",
+            "Coloca la harina en un recipiente y sazona con paprika, sal y pimienta.",
+            "En otro recipiente bate los huevos con la leche.",
+            "Pasa cada aro por harina, después por la mezcla de huevo y finalmente por el pan molido.",
+            "Fríe en aceite caliente hasta que estén dorados y crujientes.",
+            "Coloca sobre papel absorbente y deja enfriar un poco antes de servir."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Flor de Cebolla Crujiente",
+        "ingredientes": [
+            "1 cebolla grande",
+            "1 taza de harina",
+            "2 huevos",
+            "1/2 taza de leche",
+            "1 taza de pan molido",
+            "1 cucharadita de paprika",
+            "1/2 cucharadita de ajo en polvo",
+            "Sal y pimienta al gusto",
+            "Aceite en aerosol"
+        ],
+        "tiempo": 35,
+        "nivel": "Experto",
+        "descripcion": "Cebolla abierta en forma de flor, empanizada y dorada para acompañar con tu dip favorito.",
+        "instrucciones": [
+            "Pela la cebolla y corta la parte superior.",
+            "Coloca la cebolla con la raíz hacia abajo y realiza cortes verticales en forma de pétalos, sin llegar a separar la base.",
+            "Separa cuidadosamente las capas para abrir la flor.",
+            "Mezcla la harina con la paprika, el ajo en polvo, sal y pimienta.",
+            "Bate los huevos con la leche.",
+            "Cubre la cebolla con harina, después con huevo y finalmente con pan molido.",
+            "Rocía con aceite y hornea a 200 °C durante 25 a 30 minutos, hasta que esté dorada y tierna."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Tacos de Cebolla Asada",
+        "ingredientes": [
+            "2 cebollas grandes",
+            "8 tortillas de maíz",
+            "1 cucharada de aceite",
+            "1 chile serrano picado",
+            "1 cucharada de jugo de limón",
+            "1/2 cucharadita de comino",
+            "Queso rallado al gusto (opcional)",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Tacos sencillos de cebolla asada con chile, limón y especias, ideales para una comida rápida.",
+        "instrucciones": [
+            "Corta las cebollas en tiras.",
+            "Calienta el aceite en una sartén y agrega la cebolla.",
+            "Cocina hasta que esté suave y ligeramente dorada.",
+            "Añade el chile, el comino, sal y pimienta.",
+            "Agrega el jugo de limón y mezcla.",
+            "Calienta las tortillas y rellénalas con la preparación.",
+            "Añade queso si lo deseas y sirve."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Cebollitas Cambray Asadas",
+        "ingredientes": [
+            "2 manojos de cebollitas cambray",
+            "1 cucharada de aceite",
+            "1 diente de ajo picado",
+            "1 cucharada de jugo de limón",
+            "1 cucharada de salsa de soya",
+            "Chile en polvo al gusto",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Cebollitas cambray doradas con ajo, limón y un toque de salsa de soya y chile.",
+        "instrucciones": [
+            "Lava las cebollitas y corta las raíces.",
+            "Calienta el aceite en una sartén o parrilla.",
+            "Coloca las cebollitas y cocina, girándolas para que se doren por todos lados.",
+            "Agrega el ajo y cocina durante un minuto.",
+            "Incorpora la salsa de soya, el jugo de limón y el chile.",
+            "Mezcla y cocina unos minutos más hasta que estén suaves.",
+            "Sirve calientes como acompañamiento."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Otros"
+    },
+    {
+        "nombre": "Cebolla Morada Encurtida con Limón y Orégano",
+        "ingredientes": [
+            "1 cebolla morada grande",
+            "1/2 taza de jugo de limón",
+            "2 cucharadas de vinagre",
+            "1 cucharadita de orégano seco",
+            "1/2 cucharadita de sal",
+            "Pimienta al gusto"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Cebolla morada encurtida con limón, vinagre y orégano para dar frescura a tacos, tostadas y ensaladas.",
+        "instrucciones": [
+            "Corta la cebolla morada en rebanadas muy finas.",
+            "Colócala en un recipiente de vidrio.",
+            "Agrega el jugo de limón, el vinagre, el orégano, la sal y la pimienta.",
+            "Mezcla para cubrir toda la cebolla.",
+            "Deja reposar durante 10 a 15 minutos antes de servir.",
+            "Conserva refrigerada en un recipiente cerrado."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Otros"
+    },
+    {
+        "nombre": "Quiche de Cebolla y Queso",
+        "ingredientes": [
+            "1 base de masa para tarta",
+            "2 cebollas grandes",
+            "3 huevos",
+            "1/2 taza de crema",
+            "1 taza de queso rallado",
+            "1 cucharada de mantequilla",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 50,
+        "nivel": "Intermedio",
+        "descripcion": "Tarta salada rellena de cebolla dorada, huevo y queso, horneada hasta quedar firme y dorada.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C.",
+            "Rebana las cebollas y cocínalas con mantequilla hasta que estén suaves y doradas.",
+            "Coloca la masa en un molde para tarta.",
+            "Bate los huevos con la crema, sal y pimienta.",
+            "Agrega la cebolla y el queso a la mezcla.",
+            "Vierte el relleno sobre la masa.",
+            "Hornea durante 30 a 35 minutos, hasta que el centro esté firme y la superficie dorada.",
+            "Deja reposar unos minutos antes de cortar."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Focaccia de Cebolla y Romero",
+        "ingredientes": [
+            "3 tazas de harina de trigo",
+            "1 taza de agua tibia",
+            "1 cucharadita de levadura seca",
+            "1 cucharadita de azúcar",
+            "1 cucharadita de sal",
+            "3 cucharadas de aceite de oliva",
+            "1 cebolla grande",
+            "1 cucharada de romero",
+            "Sal gruesa al gusto"
+        ],
+        "tiempo": 120,
+        "nivel": "Experto",
+        "descripcion": "Pan plano esponjoso con cebolla, romero y aceite de oliva, dorado por fuera y suave por dentro.",
+        "instrucciones": [
+            "Mezcla el agua tibia con la levadura y el azúcar. Deja reposar durante 10 minutos.",
+            "Agrega la harina, la sal y dos cucharadas de aceite de oliva.",
+            "Mezcla y amasa hasta obtener una masa suave.",
+            "Cubre la masa y deja reposar durante una hora o hasta que duplique su tamaño.",
+            "Coloca la masa en una charola engrasada y extiéndela.",
+            "Distribuye encima la cebolla en aros, el romero, la sal gruesa y el aceite restante.",
+            "Deja reposar otros 20 minutos.",
+            "Hornea a 200 °C durante 20 a 25 minutos, hasta que esté dorada."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Revuelto de Huevo con Cebolla y Hierbas",
+        "ingredientes": [
+            "4 huevos",
+            "1 cebolla mediana",
+            "2 cucharadas de leche",
+            "2 cucharadas de queso rallado",
+            "1 cucharada de aceite o mantequilla",
+            "2 cucharadas de perejil o cilantro picado",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Huevos revueltos con cebolla dorada, hierbas frescas y queso, ideales para un desayuno rápido.",
+        "instrucciones": [
+            "Corta la cebolla en cubos pequeños.",
+            "Calienta el aceite o la mantequilla en una sartén y sofríe la cebolla hasta que esté suave.",
+            "Bate los huevos con la leche, sal y pimienta.",
+            "Vierte los huevos en la sartén y cocina a fuego bajo, moviendo suavemente.",
+            "Cuando comiencen a cuajar, agrega el queso y las hierbas.",
+            "Continúa cocinando hasta que los huevos estén completamente cocidos."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Salteado de Cebolla, Pimientos y Carne",
+        "ingredientes": [
+            "2 cebollas grandes",
+            "2 pimientos morrones",
+            "300 g de bistec en tiras",
+            "2 dientes de ajo",
+            "2 cucharadas de aceite",
+            "1 cucharadita de paprika",
+            "Sal y pimienta al gusto",
+            "Tortillas para acompañar (opcional)"
+        ],
+        "tiempo": 25,
+        "nivel": "Intermedio",
+        "descripcion": "Salteado de cebolla, pimientos y tiras de carne con ajo y especias, ideal para servir como plato fuerte o en fajitas.",
+        "instrucciones": [
+            "Corta las cebollas y los pimientos en tiras.",
+            "Pica finamente el ajo.",
+            "Calienta el aceite en una sartén amplia y cocina la carne hasta que esté bien cocida.",
+            "Agrega el ajo, la cebolla y los pimientos.",
+            "Sazona con paprika, sal y pimienta.",
+            "Saltea hasta que las verduras estén suaves pero conserven algo de textura.",
+            "Sirve caliente, solo o acompañado de tortillas."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Ensalada de Cebolla Morada, Jitomate, Pepino y Aguacate",
+        "ingredientes": [
+            "1/2 cebolla morada",
+            "2 jitomates",
+            "1 pepino",
+            "1 aguacate",
+            "2 cucharadas de aceite de oliva",
+            "2 cucharadas de jugo de limón",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Ensalada fresca y colorida de verduras con aguacate, limón y aceite de oliva.",
+        "instrucciones": [
+            "Corta la cebolla morada en rebanadas finas.",
+            "Lava y corta los jitomates y el pepino en cubos.",
+            "Corta el aguacate en cubos.",
+            "Coloca todos los ingredientes en un recipiente.",
+            "Agrega el aceite de oliva, el jugo de limón, sal y pimienta.",
+            "Mezcla suavemente y sirve fresca."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    }
 
 ]
