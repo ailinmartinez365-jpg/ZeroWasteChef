@@ -4,7 +4,6 @@ import os
 
 import recetas as modulo_recetas
 st.write("Total de recetas:", len(recetas))
-
 import recetas_familia
 import recetas_temporada
 
