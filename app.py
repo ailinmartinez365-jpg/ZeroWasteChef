@@ -424,14 +424,6 @@ with pestaña_buscador:
 
                     st.markdown(f"**{receta['nombre']}**")
 
-                    if os.path.exists(ruta_imagen):
-                        st.image(
-                            ruta_imagen,
-                            use_container_width=True
-                        )
-                    else:
-                        st.info("Imagen próximamente")
-
                     st.metric(
                         "Coincidencia",
                         f"{porcentaje}%"
