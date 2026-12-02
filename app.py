@@ -3,6 +3,12 @@ import streamlit as st
 import os
 
 import recetas as modulo_recetas
+st.write("Total de recetas:", len(recetas))
+
+st.write([
+    r["nombre"] for r in recetas
+    if r.get("categoria") == "Postres"
+])
 import recetas_familia
 import recetas_temporada
 
