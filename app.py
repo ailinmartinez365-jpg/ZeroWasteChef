@@ -759,7 +759,7 @@ with pestaña_temporada:
     )
 
     recetas_temporada_filtradas = [
-        receta for receta in temporada
+        receta for receta in recetas_temporada.temporada
         if receta.get("categoria") == temporada_seleccionada
         or receta.get("subcategoria") == temporada_seleccionada
     ]
