@@ -6,9 +6,6 @@ import recetas as modulo_recetas
 import recetas_familia
 import recetas_temporada
 
-recetas = modulo_recetas.recetas
-familia = recetas_familia.familia
-temporada = recetas_temporada.temporada
 
 # ESTILOS VISUALES DE KITCHEN HELP
 st.markdown("""
