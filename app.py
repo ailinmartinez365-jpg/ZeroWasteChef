@@ -173,30 +173,6 @@ def mostrar_carruseles_por_nivel(lista_recetas, seccion):
 
                     with st.container(border=True):
 
-                        imagen = receta.get("imagen")
-
-                        if imagen:
-                            ruta_imagen = os.path.join(
-                                os.path.dirname(__file__),
-                                imagen
-                            )
-
-                            if os.path.exists(ruta_imagen):
-                                st.image(
-                                    ruta_imagen,
-                                    use_container_width=True
-                                )
-                            else:
-                                st.info("Imagen próximamente")
-                        else:
-                            st.info("Imagen próximamente")
-
-                        st.markdown(f"**{receta['nombre']}**")
-
-                        st.caption(
-                            f"{receta.get('tiempo', 'No especificado')} minutos"
-                        )
-
                         with st.expander("Ver receta"):
 
                             st.write("**Ingredientes**")
