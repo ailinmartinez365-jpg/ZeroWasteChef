@@ -706,7 +706,7 @@ with pestaña_menu:
 
     recetas_filtradas = []
 
-    for receta in recetas:
+    for receta in modulo_recetas.recetas:
 
         if receta["categoria"] == categoria:
 
