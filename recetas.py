@@ -1108,6 +1108,5 @@ recetas = [
         ],
         "categoria": "Comida"
     }
-]
     
 ]
