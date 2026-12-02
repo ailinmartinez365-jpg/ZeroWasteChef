@@ -462,7 +462,7 @@ with pestaña_buscador:
     # BUSCAR RECETAS
     resultados = []
 
-    for receta in recetas:
+    for receta in modulo_recetas.recetas:
 
         # FILTRO DE TIEMPO
         if filtro_tiempo == "10 minutos":
