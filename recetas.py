@@ -1,7 +1,7 @@
 recetas = [
 
     # ==================== COMIDA ====================
-        {
+    {
         "nombre": "GALLETAS DE AZÚCAR CLÁSICAS",
         "imagen": "imagenes/galletas_azucar_clasicas.png",
         "ingredientes": [
