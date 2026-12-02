@@ -3593,6 +3593,423 @@ recetas = [
         ],
         "categoria": "Postres",
         "subcategoria": ""
+    },
+    {
+        "nombre": "Huevos Revueltos Cremosos con Hierbas y Queso",
+        "ingredientes": [
+            "4 huevos",
+            "2 cucharadas de leche o crema",
+            "1 cucharada de mantequilla",
+            "1/4 de taza de queso rallado",
+            "1 cucharada de cebollín o perejil picado",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 10,
+        "nivel": "Principiante",
+        "descripcion": "Huevos suaves y cremosos preparados a fuego bajo con queso y hierbas frescas.",
+        "instrucciones": [
+            "Casca los huevos en un recipiente y bátelos con la leche o crema.",
+            "Agrega sal y pimienta al gusto.",
+            "Derrite la mantequilla en una sartén a fuego bajo.",
+            "Vierte los huevos y remueve suavemente con una espátula.",
+            "Cuando comiencen a cuajar, incorpora el queso rallado.",
+            "Continúa moviendo hasta que estén completamente cocidos, pero todavía suaves.",
+            "Retira del fuego y agrega el cebollín o perejil.",
+            "Sirve inmediatamente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Huevos Estrellados con Orilla Crujiente",
+        "ingredientes": [
+            "2 huevos",
+            "2 cucharadas de aceite o mantequilla",
+            "Sal al gusto",
+            "Pimienta al gusto",
+            "2 rebanadas de pan tostado (opcional)"
+        ],
+        "tiempo": 10,
+        "nivel": "Principiante",
+        "descripcion": "Huevos fritos con claras doradas y yemas suaves, ideales para acompañar desayunos caseros.",
+        "instrucciones": [
+            "Calienta el aceite o la mantequilla en una sartén a fuego medio.",
+            "Casca cuidadosamente un huevo en un recipiente pequeño.",
+            "Desliza el huevo en la sartén caliente.",
+            "Cocina hasta que la clara esté completamente cuajada y los bordes dorados.",
+            "Si prefieres la yema más cocida, tapa la sartén durante unos minutos.",
+            "Repite el procedimiento con el segundo huevo.",
+            "Sazona con sal y pimienta y sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Omelette Relleno de Champiñones y Queso",
+        "ingredientes": [
+            "3 huevos",
+            "100 g de champiñones",
+            "1/4 de taza de queso rallado",
+            "1/4 de cebolla",
+            "1 cucharada de mantequilla",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 20,
+        "nivel": "Intermedio",
+        "descripcion": "Tortilla francesa suave rellena de champiñones salteados y queso derretido.",
+        "instrucciones": [
+            "Rebana los champiñones y pica finamente la cebolla.",
+            "Derrite un poco de mantequilla en una sartén.",
+            "Agrega la cebolla y los champiñones y cocina hasta que estén suaves. Reserva.",
+            "Bate los huevos con sal y pimienta.",
+            "Derrite el resto de la mantequilla en una sartén antiadherente.",
+            "Vierte los huevos y distribúyelos por toda la superficie.",
+            "Cuando comiencen a cuajar, agrega los champiñones y el queso en una mitad.",
+            "Dobla el omelette y cocina hasta que el huevo esté completamente cuajado.",
+            "Sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Huevos Rancheros",
+        "ingredientes": [
+            "2 huevos",
+            "2 tortillas de maíz",
+            "2 jitomates",
+            "1 chile serrano",
+            "1/4 de cebolla",
+            "1 diente de ajo",
+            "1/2 taza de frijoles refritos",
+            "2 cucharadas de aceite",
+            "Sal al gusto",
+            "Aguacate al gusto"
+        ],
+        "tiempo": 25,
+        "nivel": "Intermedio",
+        "descripcion": "Huevos servidos sobre tortillas doradas y bañados con salsa casera de jitomate y chile.",
+        "instrucciones": [
+            "Licúa los jitomates con el chile, la cebolla, el ajo y un poco de agua.",
+            "Calienta una cucharadita de aceite en una olla y cocina la salsa durante 10 minutos.",
+            "Sazona la salsa con sal.",
+            "Calienta las tortillas en una sartén con un poco de aceite.",
+            "Cocina los huevos en otra sartén hasta que estén completamente cuajados a tu gusto.",
+            "Unta los frijoles sobre las tortillas.",
+            "Coloca un huevo sobre cada tortilla.",
+            "Baña con la salsa caliente y acompaña con aguacate."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Pan Tostado con Aguacate y Huevo Pochado",
+        "ingredientes": [
+            "2 rebanadas de pan integral o rústico",
+            "1 aguacate maduro",
+            "2 huevos",
+            "1 cucharada de jugo de limón",
+            "1 cucharada de vinagre",
+            "Sal y pimienta al gusto",
+            "Chile en hojuelas al gusto (opcional)"
+        ],
+        "tiempo": 20,
+        "nivel": "Experto",
+        "descripcion": "Pan crujiente con aguacate machacado y huevo pochado, acompañado de limón y especias.",
+        "instrucciones": [
+            "Tuesta las rebanadas de pan.",
+            "Machaca el aguacate con el jugo de limón, sal y pimienta.",
+            "Calienta agua en una olla y agrega el vinagre.",
+            "Casca cada huevo en un recipiente pequeño.",
+            "Desliza cuidadosamente un huevo en el agua caliente y cocina hasta que la clara esté cuajada.",
+            "Retira con una espumadera y repite con el otro huevo.",
+            "Unta el aguacate sobre el pan tostado.",
+            "Coloca los huevos encima y sazona con pimienta o chile en hojuelas."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Tortilla Española de Papa y Cebolla",
+        "ingredientes": [
+            "4 huevos",
+            "3 papas medianas",
+            "1 cebolla mediana",
+            "1/3 de taza de aceite de oliva",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 40,
+        "nivel": "Intermedio",
+        "descripcion": "Tortilla tradicional de huevo con papas y cebolla, dorada por fuera y suave por dentro.",
+        "instrucciones": [
+            "Pela las papas y córtalas en láminas delgadas.",
+            "Corta la cebolla en tiras finas.",
+            "Calienta el aceite en una sartén y cocina las papas y la cebolla a fuego medio-bajo hasta que estén suaves.",
+            "Escurre el exceso de aceite.",
+            "Bate los huevos en un recipiente y sazona con sal y pimienta.",
+            "Incorpora las papas y la cebolla a los huevos.",
+            "Vierte la mezcla en una sartén antiadherente.",
+            "Cocina a fuego bajo hasta que la base esté firme.",
+            "Voltea cuidadosamente con ayuda de un plato y cocina el otro lado hasta que el centro esté completamente cuajado."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Frittata de Verduras y Queso",
+        "ingredientes": [
+            "5 huevos",
+            "1/2 calabacita",
+            "1/2 pimiento morrón",
+            "1 taza de espinacas",
+            "1/4 de cebolla",
+            "1/2 taza de queso rallado",
+            "1 cucharada de aceite de oliva",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Preparación horneada de huevo con verduras y queso, fácil de porcionar y compartir.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C.",
+            "Corta la calabacita, el pimiento y la cebolla en cubos pequeños.",
+            "Calienta el aceite en una sartén apta para horno y sofríe las verduras.",
+            "Agrega las espinacas y cocina hasta que reduzcan su tamaño.",
+            "Bate los huevos con sal y pimienta.",
+            "Vierte los huevos sobre las verduras.",
+            "Distribuye el queso rallado encima.",
+            "Cocina unos minutos a fuego bajo y después lleva al horno.",
+            "Hornea hasta que el centro esté completamente cuajado y el queso dorado.",
+            "Deja reposar antes de cortar en porciones."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Huevos Ahogados en Salsa de Jitomate",
+        "ingredientes": [
+            "4 huevos",
+            "4 jitomates maduros",
+            "1/4 de cebolla",
+            "2 dientes de ajo",
+            "1 chile serrano",
+            "1/2 cucharadita de comino",
+            "1/2 cucharadita de paprika",
+            "1 cucharada de aceite",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 25,
+        "nivel": "Intermedio",
+        "descripcion": "Huevos cocinados en una salsa condimentada de jitomate, ajo, cebolla y chile.",
+        "instrucciones": [
+            "Pica la cebolla, el ajo y el chile.",
+            "Corta los jitomates en cubos pequeños.",
+            "Calienta el aceite en una sartén amplia.",
+            "Sofríe la cebolla, el ajo y el chile.",
+            "Agrega los jitomates, el comino, la paprika, sal y pimienta.",
+            "Cocina hasta obtener una salsa espesa.",
+            "Haz pequeños espacios en la salsa y agrega los huevos.",
+            "Tapa la sartén y cocina a fuego bajo hasta que las claras estén completamente cuajadas.",
+            "Sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Enfrijoladas Rellenas de Huevo",
+        "ingredientes": [
+            "4 tortillas de maíz",
+            "4 huevos",
+            "1 1/2 tazas de frijoles cocidos",
+            "1/2 taza de caldo de frijoles",
+            "1/4 de cebolla",
+            "1/2 taza de queso fresco",
+            "2 cucharadas de crema",
+            "1 cucharada de aceite",
+            "Sal al gusto"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Tortillas rellenas de huevo revuelto y cubiertas con una salsa cremosa de frijoles.",
+        "instrucciones": [
+            "Licúa los frijoles con el caldo hasta obtener una salsa suave.",
+            "Calienta la salsa en una olla y sazona con sal.",
+            "Pica la cebolla y sofríela en una sartén.",
+            "Bate los huevos y agrégalos a la sartén.",
+            "Cocina moviendo suavemente hasta que estén completamente cuajados.",
+            "Calienta las tortillas para que puedan doblarse fácilmente.",
+            "Rellena cada tortilla con huevo y dóblala.",
+            "Coloca las tortillas en un plato y báñalas con la salsa de frijoles.",
+            "Decora con queso fresco y crema."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
+    },
+    {
+        "nombre": "Arroz Frito con Huevo y Verduras",
+        "ingredientes": [
+            "2 tazas de arroz cocido y refrigerado",
+            "2 huevos",
+            "1 zanahoria",
+            "1/2 taza de chícharos",
+            "2 cebollitas cambray",
+            "2 cucharadas de salsa de soya",
+            "1 cucharadita de aceite de ajonjolí",
+            "1 cucharada de aceite vegetal"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Arroz salteado con huevo, zanahoria, chícharos y salsa de soya, ideal para aprovechar arroz cocido.",
+        "instrucciones": [
+            "Pica la zanahoria y las cebollitas cambray.",
+            "Calienta el aceite vegetal en una sartén amplia.",
+            "Bate los huevos y cocínalos hasta que estén completamente cuajados. Reserva.",
+            "Agrega la zanahoria y los chícharos y cocina durante unos minutos.",
+            "Incorpora el arroz frío y mezcla para separar los granos.",
+            "Añade la salsa de soya y el aceite de ajonjolí.",
+            "Regresa el huevo a la sartén.",
+            "Agrega las cebollitas y saltea todo durante unos minutos.",
+            "Sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Huevos Rellenos con Mostaza y Pimentón",
+        "ingredientes": [
+            "6 huevos",
+            "3 cucharadas de mayonesa o yogur natural",
+            "1 cucharadita de mostaza",
+            "1 cucharadita de jugo de limón",
+            "Sal y pimienta al gusto",
+            "1/2 cucharadita de pimentón",
+            "Perejil picado al gusto"
+        ],
+        "tiempo": 25,
+        "nivel": "Principiante",
+        "descripcion": "Mitades de huevo cocido rellenas con una mezcla cremosa de yema, mostaza y mayonesa.",
+        "instrucciones": [
+            "Coloca los huevos en una olla con agua y lleva a ebullición.",
+            "Cocina durante 10 a 12 minutos hasta que estén completamente cocidos.",
+            "Enfría los huevos en agua fría y retira las cáscaras.",
+            "Corta cada huevo por la mitad a lo largo.",
+            "Retira las yemas y colócalas en un recipiente.",
+            "Machaca las yemas con la mayonesa, la mostaza y el jugo de limón.",
+            "Sazona con sal y pimienta.",
+            "Rellena las claras con la mezcla.",
+            "Decora con pimentón y perejil y refrigera hasta servir."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Huevos Marinados Estilo Ramen",
+        "ingredientes": [
+            "4 huevos",
+            "1/4 de taza de salsa de soya",
+            "1/4 de taza de agua",
+            "1 cucharadita de azúcar o miel",
+            "1 diente de ajo",
+            "1 cucharadita de jengibre rallado"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Huevos cocidos marinados en salsa de soya, ajo y jengibre para acompañar sopas y platos orientales.",
+        "instrucciones": [
+            "Coloca los huevos en una olla con agua y cocina hasta que estén completamente cocidos.",
+            "Enfría los huevos y retira cuidadosamente las cáscaras.",
+            "Mezcla la salsa de soya, el agua, el azúcar, el ajo y el jengibre.",
+            "Coloca los huevos en un recipiente con tapa.",
+            "Vierte la mezcla sobre los huevos hasta cubrirlos parcialmente.",
+            "Refrigera durante varias horas, moviendo el recipiente ocasionalmente para distribuir el marinado.",
+            "Retira los huevos del líquido y córtalos por la mitad para servir.",
+            "Mantén refrigerados hasta el momento de consumir."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Otros"
+    },
+    {
+        "nombre": "Tortitas de Papa con Huevo y Queso",
+        "ingredientes": [
+            "3 papas medianas",
+            "1 huevo",
+            "1/2 taza de queso rallado",
+            "3 cucharadas de harina",
+            "2 cucharadas de perejil picado",
+            "1/2 cucharadita de ajo en polvo",
+            "Sal y pimienta al gusto",
+            "2 cucharadas de aceite"
+        ],
+        "tiempo": 35,
+        "nivel": "Principiante",
+        "descripcion": "Tortitas suaves de papa mezcladas con huevo, queso y hierbas, doradas en sartén.",
+        "instrucciones": [
+            "Pela las papas y córtalas en cubos.",
+            "Cocina las papas en agua hasta que estén suaves.",
+            "Escurre y machaca las papas hasta formar un puré.",
+            "Agrega el huevo, el queso, la harina y el perejil.",
+            "Sazona con ajo en polvo, sal y pimienta.",
+            "Mezcla hasta integrar todos los ingredientes.",
+            "Forma tortitas pequeñas.",
+            "Calienta el aceite en una sartén.",
+            "Cocina las tortitas por ambos lados hasta que estén doradas y calientes en el centro.",
+            "Sirve acompañadas de salsa o ensalada."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Flan Casero de Vainilla",
+        "ingredientes": [
+            "4 huevos",
+            "2 tazas de leche",
+            "1/2 taza de azúcar",
+            "1 cucharadita de vainilla",
+            "1/2 taza de azúcar para el caramelo",
+            "2 cucharadas de agua"
+        ],
+        "tiempo": 70,
+        "nivel": "Intermedio",
+        "descripcion": "Postre tradicional de textura suave y cremosa, preparado con leche, huevo, vainilla y caramelo.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C.",
+            "Coloca el azúcar y el agua para el caramelo en una sartén pequeña.",
+            "Calienta hasta obtener un caramelo dorado y viértelo cuidadosamente en un molde.",
+            "Bate los huevos con la leche, el azúcar y la vainilla.",
+            "Cuela la mezcla y viértela en el molde con caramelo.",
+            "Coloca el molde dentro de un recipiente más grande con agua caliente para cocinar a baño María.",
+            "Hornea durante 45 a 55 minutos, hasta que el centro esté firme.",
+            "Retira del horno y deja enfriar.",
+            "Refrigera durante varias horas antes de desmoldar."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "Pan Francés con Canela y Vainilla",
+        "ingredientes": [
+            "4 rebanadas de pan",
+            "2 huevos",
+            "1/2 taza de leche",
+            "1 cucharadita de vainilla",
+            "1/2 cucharadita de canela",
+            "1 cucharada de mantequilla",
+            "Miel o fruta para acompañar",
+            "Azúcar al gusto"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Rebanadas de pan bañadas en una mezcla de huevo, leche, canela y vainilla, doradas en mantequilla.",
+        "instrucciones": [
+            "Bate los huevos con la leche, la vainilla, la canela y un poco de azúcar.",
+            "Calienta la mantequilla en una sartén a fuego medio.",
+            "Sumerge cada rebanada de pan en la mezcla por ambos lados.",
+            "Coloca el pan en la sartén caliente.",
+            "Cocina por ambos lados hasta que esté dorado y el centro completamente cocido.",
+            "Repite con las demás rebanadas.",
+            "Sirve caliente con miel, fruta fresca o azúcar con canela."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Desayuno"
     }
 
 ]
