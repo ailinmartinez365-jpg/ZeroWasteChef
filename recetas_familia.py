@@ -477,5 +477,379 @@ familia = [
             "Rectifica la sal y sirve caliente."
         ],
         "categoria": "En familia"
+    },
+    familia.extend([
+    {
+        "nombre": "Brochetas de Fruta con Malvaviscos y Chocolate",
+        "ingredientes": [
+            "8 fresas",
+            "1 plátano",
+            "1 taza de uvas sin semillas",
+            "1 taza de piña en cubos",
+            "12 malvaviscos",
+            "100 g de chocolate semiamargo",
+            "Palitos para brocheta"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Brochetas coloridas de fruta y malvaviscos decoradas con chocolate derretido.",
+        "instrucciones": [
+            "Lava y seca las fresas y las uvas. Corta el plátano y la piña en trozos pequeños.",
+            "Con ayuda de una persona adulta, coloca alternadamente la fruta y los malvaviscos en los palitos.",
+            "Pica el chocolate y derrítelo en intervalos cortos en el microondas, mezclando entre cada intervalo.",
+            "Deja que el chocolate se entibie y rocíalo sobre las brochetas.",
+            "Refrigera unos minutos hasta que el chocolate se endurezca y sirve."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Plátanos Congelados con Toppings",
+        "ingredientes": [
+            "2 plátanos firmes",
+            "100 g de chocolate semiamargo o 1/2 taza de yogur espeso",
+            "2 cucharadas de granillo de colores",
+            "2 cucharadas de nuez picada o coco rallado",
+            "2 cucharadas de cereal triturado",
+            "4 palitos para paleta"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Mitades de plátano cubiertas con chocolate o yogur y decoradas con toppings crujientes.",
+        "instrucciones": [
+            "Pela los plátanos y córtalos por la mitad.",
+            "Inserta un palito en el extremo de cada mitad y colócalas sobre una charola con papel para hornear.",
+            "Congela durante 30 minutos para que estén firmes.",
+            "Derrite el chocolate, si lo vas a utilizar, y deja que se entibie.",
+            "Cubre los plátanos con chocolate o yogur.",
+            "Agrega el granillo, la nuez, el coco o el cereal antes de que la cobertura se endurezca.",
+            "Congela durante al menos dos horas y sirve."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Bolitas de Galleta con Queso Crema",
+        "ingredientes": [
+            "200 g de galletas dulces tipo María o de vainilla",
+            "100 g de queso crema suavizado",
+            "1 cucharadita de vainilla",
+            "100 g de chocolate para decorar",
+            "2 cucharadas de chispas de colores"
+        ],
+        "tiempo": 25,
+        "nivel": "Principiante",
+        "descripcion": "Bocaditos sin horno hechos con galletas trituradas y queso crema, decorados con chocolate y chispas.",
+        "instrucciones": [
+            "Tritura las galletas hasta obtener migas finas.",
+            "Mezcla las migas con el queso crema y la vainilla hasta formar una masa moldeable.",
+            "Forma bolitas pequeñas y colócalas en una charola.",
+            "Refrigera durante 30 minutos para que se endurezcan.",
+            "Derrite el chocolate y deja que se entibie.",
+            "Decora las bolitas con hilos de chocolate y chispas de colores.",
+            "Refrigera hasta el momento de servir."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Manzanas Sonrisa con Crema de Cacahuate",
+        "ingredientes": [
+            "2 manzanas",
+            "4 cucharadas de crema de cacahuate o crema de avellana",
+            "1/2 taza de mini malvaviscos",
+            "1 cucharada de jugo de limón"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Gajos de manzana unidos con crema y mini malvaviscos para formar bocaditos con forma de sonrisa.",
+        "instrucciones": [
+            "Lava las manzanas y córtalas en gajos delgados, retirando las semillas.",
+            "Mezcla el jugo de limón con una cucharada de agua y unta ligeramente los gajos para evitar que se oscurezcan.",
+            "Unta crema de cacahuate o de avellana en un lado de cada gajo.",
+            "Coloca mini malvaviscos sobre la crema de uno de los gajos.",
+            "Cubre con otro gajo, con la parte untada hacia adentro, para formar una sonrisa.",
+            "Sirve inmediatamente."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Barras Crujientes de Arroz Inflado y Malvavisco",
+        "ingredientes": [
+            "4 tazas de arroz inflado",
+            "200 g de malvaviscos",
+            "3 cucharadas de mantequilla",
+            "2 cucharadas de chispas de colores (opcional)"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Barras dulces y crujientes de arroz inflado unido con malvavisco derretido.",
+        "instrucciones": [
+            "Engrasa ligeramente un molde cuadrado o cúbrelo con papel para hornear.",
+            "Derrite la mantequilla en una olla a fuego bajo.",
+            "Agrega los malvaviscos y mezcla hasta que se derritan.",
+            "Retira del fuego e incorpora el arroz inflado.",
+            "Añade las chispas de colores si deseas utilizarlas.",
+            "Pasa la mezcla al molde y presiónala suavemente con una espátula engrasada.",
+            "Deja enfriar hasta que esté firme y corta en barras o cuadros."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Hot Cakes de Figuritas con Fruta",
+        "ingredientes": [
+            "1 taza de harina de trigo",
+            "1 cucharada de azúcar",
+            "1 cucharadita de polvo para hornear",
+            "1 huevo",
+            "3/4 de taza de leche",
+            "2 cucharadas de mantequilla derretida",
+            "1 cucharadita de vainilla",
+            "1 plátano",
+            "4 fresas",
+            "1/4 de taza de arándanos"
+        ],
+        "tiempo": 25,
+        "nivel": "Intermedio",
+        "descripcion": "Hot cakes pequeños con formas divertidas, acompañados de fruta para crear caritas o figuras.",
+        "instrucciones": [
+            "Mezcla la harina, el azúcar y el polvo para hornear.",
+            "Agrega el huevo, la leche, la mantequilla y la vainilla. Mezcla hasta integrar.",
+            "Calienta una sartén antiadherente a fuego medio-bajo y engrásala ligeramente.",
+            "Vierte pequeñas porciones de masa formando círculos y figuras sencillas.",
+            "Cocina hasta que aparezcan burbujas y la parte inferior esté dorada.",
+            "Voltea y cocina el otro lado hasta que esté completamente cocido.",
+            "Corta el plátano y las fresas en rebanadas.",
+            "Decora los hot cakes con la fruta para formar caritas o figuras."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Rollitos de Pan con Crema de Avellana y Fresa",
+        "ingredientes": [
+            "4 rebanadas de pan de caja",
+            "4 cucharadas de crema de avellana o queso crema",
+            "4 fresas",
+            "2 cucharadas de mermelada (opcional)"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Rollitos suaves de pan rellenos de crema y fruta, cortados en bocaditos fáciles de compartir.",
+        "instrucciones": [
+            "Retira las orillas del pan y aplana cada rebanada con un rodillo.",
+            "Unta una capa delgada de crema de avellana o queso crema.",
+            "Si deseas, agrega un poco de mermelada.",
+            "Lava las fresas, sécalas y córtalas en trocitos pequeños.",
+            "Coloca los trocitos de fresa cerca de un extremo del pan.",
+            "Enrolla cada rebanada con cuidado y corta en bocaditos.",
+            "Sirve inmediatamente."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Waffles con Yogur, Miel y Fruta",
+        "ingredientes": [
+            "2 waffles preparados",
+            "1/2 taza de yogur natural o de vainilla",
+            "1 cucharada de miel",
+            "4 fresas",
+            "1 kiwi",
+            "1/2 plátano",
+            "1/4 de taza de arándanos"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Waffles acompañados de yogur, miel y una variedad de frutas de distintos colores.",
+        "instrucciones": [
+            "Prepara los waffles siguiendo las instrucciones del paquete o tu receta habitual.",
+            "Lava y corta las fresas, el kiwi y el plátano en rebanadas.",
+            "Coloca los waffles en un plato y agrega el yogur encima o a un lado.",
+            "Distribuye las frutas sobre los waffles.",
+            "Añade un poco de miel y sirve."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Gelatina Mosaico de Colores",
+        "ingredientes": [
+            "1 sobre de gelatina de fresa",
+            "1 sobre de gelatina de limón",
+            "1 sobre de gelatina de uva",
+            "1 sobre de gelatina de leche o sabor vainilla",
+            "1 taza de leche evaporada",
+            "1 taza de leche condensada",
+            "2 tazas de leche",
+            "Grenetina sin sabor, según las instrucciones del sobre"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Cubitos de gelatina de diferentes sabores mezclados en una base cremosa de leche.",
+        "instrucciones": [
+            "Prepara por separado las gelatinas de fresa, limón y uva siguiendo las instrucciones de sus sobres.",
+            "Refrigera hasta que estén completamente firmes.",
+            "Corta las gelatinas en cubitos y distribúyelos en un molde grande.",
+            "Hidrata y disuelve la grenetina sin sabor siguiendo las instrucciones del empaque.",
+            "Mezcla la leche evaporada, la leche condensada y la leche en un recipiente.",
+            "Agrega la grenetina disuelta y mezcla bien.",
+            "Vierte la mezcla cremosa sobre los cubitos de gelatina.",
+            "Refrigera durante al menos cuatro horas, hasta que esté firme.",
+            "Desmolda o sirve en porciones."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Paletas de Yogur y Fruta Natural",
+        "ingredientes": [
+            "2 tazas de yogur natural",
+            "1 taza de mango en cubos",
+            "1 taza de fresas picadas",
+            "1 durazno picado",
+            "2 cucharadas de miel (opcional)"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Paletas refrescantes de yogur con trozos de fruta natural, fáciles de preparar y congelar.",
+        "instrucciones": [
+            "Lava y corta las frutas en trozos pequeños.",
+            "Mezcla el yogur con la miel si deseas endulzarlo.",
+            "Incorpora la fruta al yogur.",
+            "Distribuye la mezcla en moldes para paletas.",
+            "Coloca los palitos y congela durante al menos seis horas.",
+            "Para desmoldar, pasa brevemente la parte exterior del molde por agua tibia."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Galletas de Mantequilla con Formas",
+        "ingredientes": [
+            "2 tazas de harina de trigo",
+            "1/2 taza de mantequilla suavizada",
+            "1/2 taza de azúcar",
+            "1 huevo",
+            "1 cucharadita de vainilla",
+            "1 pizca de sal",
+            "Glaseado o azúcar de colores para decorar (opcional)"
+        ],
+        "tiempo": 35,
+        "nivel": "Intermedio",
+        "descripcion": "Galletas de mantequilla que pueden cortarse con moldes de estrellas, corazones o animales y decorarse al gusto.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C y prepara una charola con papel para hornear.",
+            "Bate la mantequilla con el azúcar hasta obtener una mezcla cremosa.",
+            "Agrega el huevo y la vainilla.",
+            "Incorpora la harina y la sal hasta formar una masa suave.",
+            "Refrigera la masa durante 15 minutos para que sea más fácil manejarla.",
+            "Extiende la masa sobre una superficie ligeramente enharinada.",
+            "Corta las figuras con moldes y colócalas en la charola.",
+            "Hornea durante 10 a 12 minutos, hasta que las orillas estén ligeramente doradas.",
+            "Deja enfriar por completo y decora si lo deseas."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Mini Cupcakes de Vainilla o Chocolate",
+        "ingredientes": [
+            "1 taza de harina de trigo",
+            "1/2 taza de azúcar",
+            "1 huevo",
+            "1/2 taza de leche",
+            "1/4 de taza de aceite vegetal",
+            "1 cucharadita de vainilla",
+            "1 cucharadita de polvo para hornear",
+            "1 cucharada de cocoa (opcional)",
+            "1 taza de betún preparado",
+            "Chispas de colores para decorar"
+        ],
+        "tiempo": 35,
+        "nivel": "Intermedio",
+        "descripcion": "Pequeños cupcakes de vainilla o chocolate decorados con betún suave y chispas de colores.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C y coloca capacillos pequeños en un molde para mini cupcakes.",
+            "Mezcla la harina, el azúcar y el polvo para hornear.",
+            "Agrega el huevo, la leche, el aceite y la vainilla.",
+            "Si deseas hacerlos de chocolate, incorpora la cocoa.",
+            "Mezcla hasta integrar y distribuye la masa en los capacillos, llenándolos hasta dos tercios.",
+            "Hornea durante 12 a 16 minutos, hasta que estén cocidos.",
+            "Deja enfriar completamente.",
+            "Decora con betún y chispas de colores."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Empanaditas Dulces de Hojaldre",
+        "ingredientes": [
+            "1 paquete de pasta de hojaldre descongelada",
+            "1 manzana",
+            "2 cucharadas de azúcar",
+            "1/2 cucharadita de canela",
+            "4 cucharadas de cajeta, mermelada o crema dulce",
+            "1 huevo batido para barnizar",
+            "Azúcar para espolvorear (opcional)"
+        ],
+        "tiempo": 35,
+        "nivel": "Intermedio",
+        "descripcion": "Empanaditas doradas de hojaldre con relleno de manzana y canela o una opción dulce cremosa.",
+        "instrucciones": [
+            "Precalienta el horno a 190 °C y prepara una charola con papel para hornear.",
+            "Pela la manzana y córtala en cubitos pequeños.",
+            "Mezcla la manzana con el azúcar y la canela.",
+            "Extiende el hojaldre y corta círculos del tamaño deseado.",
+            "Coloca una pequeña porción de manzana o cajeta en el centro de cada círculo.",
+            "Dobla los círculos por la mitad y presiona las orillas con un tenedor para sellarlas.",
+            "Barniza con huevo batido y espolvorea un poco de azúcar si lo deseas.",
+            "Hornea durante 18 a 22 minutos, hasta que estén infladas y doradas.",
+            "Deja enfriar un poco antes de servir."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Muffins de Plátano con Chispas de Chocolate",
+        "ingredientes": [
+            "2 plátanos maduros",
+            "1 1/2 tazas de harina de trigo",
+            "1/3 de taza de azúcar",
+            "1 huevo",
+            "1/3 de taza de aceite vegetal",
+            "1 cucharadita de vainilla",
+            "1 cucharadita de polvo para hornear",
+            "1/2 cucharadita de bicarbonato",
+            "1/2 taza de chispas de chocolate"
+        ],
+        "tiempo": 35,
+        "nivel": "Principiante",
+        "descripcion": "Muffins suaves y dulces gracias al plátano maduro, con chispas de chocolate para el desayuno o la merienda.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C y coloca capacillos en un molde para muffins.",
+            "Machaca los plátanos en un recipiente.",
+            "Agrega el huevo, el aceite, el azúcar y la vainilla. Mezcla bien.",
+            "Incorpora la harina, el polvo para hornear y el bicarbonato.",
+            "Añade las chispas de chocolate y mezcla suavemente.",
+            "Distribuye la masa en los capacillos, llenándolos hasta dos tercios.",
+            "Hornea durante 18 a 22 minutos, hasta que estén cocidos.",
+            "Deja enfriar antes de servir o guardar."
+        ],
+        "categoria": "Niños"
+    },
+    {
+        "nombre": "Mini Pizzas Dulces de Fruta",
+        "ingredientes": [
+            "4 galletas grandes o bases pequeñas de pan dulce",
+            "150 g de queso crema suavizado",
+            "2 cucharadas de azúcar glass",
+            "1 cucharadita de vainilla",
+            "2 fresas",
+            "1 kiwi",
+            "1 durazno",
+            "1/4 de taza de arándanos"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Bases dulces untadas con queso crema endulzado y decoradas con fruta fresca como una pizza colorida.",
+        "instrucciones": [
+            "Lava y corta las fresas, el kiwi y el durazno en rebanadas pequeñas.",
+            "Mezcla el queso crema con el azúcar glass y la vainilla hasta que quede suave.",
+            "Coloca las galletas o bases de pan en platos.",
+            "Unta una capa de queso crema endulzado sobre cada base.",
+            "Decora con las frutas, combinando colores y formas.",
+            "Refrigera unos minutos si deseas servirlas frías."
+        ],
+        "categoria": "Niños"
     }
 ]
