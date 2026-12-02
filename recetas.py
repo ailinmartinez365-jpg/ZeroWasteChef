@@ -1,7 +1,432 @@
 recetas = [
 
     # ==================== COMIDA ====================
-    
+    {
+        "nombre": "Arroz Rojo Mexicano Tradicional",
+        "ingredientes": [
+            "1 taza de arroz",
+            "2 jitomates medianos",
+            "1/4 de cebolla",
+            "1 diente de ajo",
+            "2 tazas de caldo de pollo o verduras",
+            "2 cucharadas de aceite",
+            "1/2 cucharadita de comino (opcional)",
+            "Sal al gusto",
+            "Cilantro picado al gusto"
+        ],
+        "tiempo": 30,
+        "nivel": "Principiante",
+        "descripcion": "Arroz mexicano esponjoso cocinado en un caldillo de jitomate, ajo y cebolla.",
+        "instrucciones": [
+            "Enjuaga el arroz y escúrrelo bien.",
+            "Licúa los jitomates con la cebolla, el ajo y un poco de caldo.",
+            "Calienta el aceite en una olla y agrega el arroz.",
+            "Dora el arroz ligeramente, moviendo con cuidado.",
+            "Incorpora la mezcla de jitomate y el resto del caldo.",
+            "Agrega sal y comino al gusto.",
+            "Tapa y cocina a fuego bajo durante 18 a 20 minutos, hasta que el líquido se absorba y el arroz esté suave.",
+            "Deja reposar unos minutos y sirve con cilantro."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Arroz Verde con Cilantro y Espinaca",
+        "ingredientes": [
+            "1 taza de arroz",
+            "1/2 taza de cilantro fresco",
+            "1 taza de espinacas",
+            "1/4 de cebolla",
+            "1 diente de ajo",
+            "2 tazas de caldo de verduras o pollo",
+            "2 cucharadas de aceite",
+            "Sal al gusto"
+        ],
+        "tiempo": 35,
+        "nivel": "Intermedio",
+        "descripcion": "Arroz suave y aromático preparado con una mezcla de cilantro, espinacas, ajo y cebolla.",
+        "instrucciones": [
+            "Enjuaga el arroz y escúrrelo.",
+            "Licúa el cilantro, las espinacas, la cebolla, el ajo y una taza de caldo.",
+            "Calienta el aceite en una olla y dora ligeramente el arroz.",
+            "Agrega la mezcla verde y revuelve.",
+            "Incorpora el resto del caldo y sazona con sal.",
+            "Tapa y cocina a fuego bajo durante 18 a 20 minutos.",
+            "Deja reposar unos minutos antes de servir."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Sopa de Arroz con Pollo y Verduras",
+        "ingredientes": [
+            "1/2 taza de arroz",
+            "200 g de pechuga de pollo",
+            "1 zanahoria",
+            "1 papa mediana",
+            "1/2 taza de chícharos",
+            "1/4 de cebolla",
+            "1 diente de ajo",
+            "6 tazas de caldo de pollo",
+            "Sal y pimienta al gusto",
+            "Cilantro picado al gusto"
+        ],
+        "tiempo": 40,
+        "nivel": "Principiante",
+        "descripcion": "Sopa caldosa y reconfortante con arroz, pollo y verduras, perfecta para una comida casera.",
+        "instrucciones": [
+            "Corta la zanahoria y la papa en cubos pequeños.",
+            "Coloca el caldo en una olla y agrega el pollo, la cebolla y el ajo.",
+            "Cocina hasta que el pollo esté completamente cocido.",
+            "Retira el pollo, deshébralo y reserva.",
+            "Agrega el arroz, la zanahoria, la papa y los chícharos al caldo.",
+            "Cocina hasta que el arroz y las verduras estén suaves.",
+            "Regresa el pollo deshebrado a la olla.",
+            "Sazona con sal y pimienta y sirve con cilantro."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Risotto Cremoso de Champiñones",
+        "ingredientes": [
+            "1 taza de arroz para risotto o arroz de grano corto",
+            "200 g de champiñones",
+            "1/2 cebolla",
+            "1 diente de ajo",
+            "4 tazas de caldo de verduras o pollo caliente",
+            "2 cucharadas de mantequilla",
+            "1/2 taza de queso parmesano rallado",
+            "1 cucharada de aceite de oliva",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 40,
+        "nivel": "Experto",
+        "descripcion": "Arroz cremoso cocinado lentamente con caldo, champiñones salteados y queso parmesano.",
+        "instrucciones": [
+            "Pica finamente la cebolla y el ajo. Rebana los champiñones.",
+            "Calienta el aceite en una sartén y saltea los champiñones hasta que estén dorados. Reserva.",
+            "En otra olla, derrite una cucharada de mantequilla y sofríe la cebolla y el ajo.",
+            "Agrega el arroz y mezcla durante un minuto.",
+            "Incorpora un cucharón de caldo caliente y remueve hasta que se absorba.",
+            "Continúa agregando caldo poco a poco, removiendo constantemente.",
+            "Cuando el arroz esté cremoso y cocido, incorpora los champiñones.",
+            "Agrega la mantequilla restante y el queso parmesano.",
+            "Sazona con sal y pimienta y sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Paella Casera de Pollo y Verduras",
+        "ingredientes": [
+            "1 taza de arroz",
+            "250 g de pollo en trozos",
+            "1/2 pimiento rojo",
+            "1/2 pimiento verde",
+            "1/2 taza de chícharos",
+            "1/2 taza de ejotes",
+            "2 dientes de ajo",
+            "2 1/2 tazas de caldo de pollo",
+            "1/2 cucharadita de cúrcuma o azafrán",
+            "2 cucharadas de aceite",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 45,
+        "nivel": "Intermedio",
+        "descripcion": "Arroz jugoso con pollo, pimientos y verduras, sazonado con ajo y cúrcuma.",
+        "instrucciones": [
+            "Corta los pimientos en tiras y pica el ajo.",
+            "Calienta el aceite en una sartén amplia y cocina el pollo hasta que esté dorado y completamente cocido.",
+            "Agrega el ajo, los pimientos, los ejotes y los chícharos.",
+            "Incorpora el arroz y mezcla durante un minuto.",
+            "Añade el caldo y la cúrcuma.",
+            "Sazona con sal y pimienta.",
+            "Cocina a fuego medio-bajo sin remover demasiado, hasta que el arroz absorba el caldo y esté suave.",
+            "Deja reposar unos minutos antes de servir."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Arroz Frito Estilo Oriental",
+        "ingredientes": [
+            "2 tazas de arroz cocido y refrigerado",
+            "2 huevos",
+            "1 zanahoria",
+            "1/2 taza de chícharos",
+            "2 cebollitas cambray",
+            "2 cucharadas de salsa de soya",
+            "1 cucharadita de aceite de ajonjolí",
+            "1 cucharada de aceite vegetal"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Arroz salteado con huevo, verduras y salsa de soya, inspirado en la cocina oriental.",
+        "instrucciones": [
+            "Pica la zanahoria y las cebollitas cambray.",
+            "Calienta el aceite vegetal en una sartén amplia.",
+            "Bate los huevos y cocínalos hasta que estén completamente cuajados. Retira y reserva.",
+            "Agrega la zanahoria y los chícharos y saltea durante unos minutos.",
+            "Incorpora el arroz frío y mezcla para separar los granos.",
+            "Agrega la salsa de soya y el aceite de ajonjolí.",
+            "Regresa el huevo a la sartén y añade las cebollitas.",
+            "Saltea todo durante unos minutos y sirve caliente."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Buddha Bowl de Arroz y Verduras",
+        "ingredientes": [
+            "1 taza de arroz cocido",
+            "150 g de pechuga de pollo cocida",
+            "1/2 aguacate",
+            "1 jitomate",
+            "1/2 pepino",
+            "1/2 taza de elote",
+            "2 cucharadas de jugo de limón",
+            "1 cucharada de aceite de oliva",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 25,
+        "nivel": "Explorador",
+        "descripcion": "Bowl colorido con arroz, pollo, aguacate y verduras frescas acompañado de un aderezo sencillo de limón.",
+        "instrucciones": [
+            "Prepara el arroz y deja que esté listo para servir.",
+            "Corta el pollo cocido en tiras o cubos.",
+            "Lava y corta el jitomate y el pepino.",
+            "Corta el aguacate en rebanadas.",
+            "Coloca el arroz como base en un recipiente amplio.",
+            "Distribuye encima el pollo, el aguacate, el jitomate, el pepino y el elote.",
+            "Mezcla el jugo de limón con el aceite de oliva, sal y pimienta.",
+            "Vierte el aderezo sobre el bowl y sirve."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Arroz con Frijoles y Queso",
+        "ingredientes": [
+            "1 taza de arroz cocido",
+            "1 taza de frijoles negros o refritos",
+            "1/2 taza de queso fresco desmoronado",
+            "1/4 de cebolla",
+            "1 cucharada de aceite",
+            "1/4 de taza de crema (opcional)",
+            "1 plátano macho (opcional)",
+            "Sal al gusto"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Combinación casera y rendidora de arroz, frijoles y queso, con opciones de acompañamiento.",
+        "instrucciones": [
+            "Calienta el arroz cocido en una sartén o en una olla.",
+            "En otra sartén, calienta los frijoles a fuego bajo.",
+            "Si utilizas cebolla, pícala y sofríela con un poco de aceite.",
+            "Sirve una porción de arroz y coloca los frijoles encima o a un lado.",
+            "Agrega el queso fresco desmoronado.",
+            "Añade crema si lo deseas.",
+            "Si utilizas plátano macho, córtalo en rebanadas y cocínalo en una sartén hasta que esté dorado.",
+            "Sirve acompañado del plátano."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Croquetas de Arroz con Queso",
+        "ingredientes": [
+            "2 tazas de arroz cocido",
+            "1 huevo",
+            "1/2 taza de queso rallado",
+            "1/2 taza de pan molido",
+            "2 cucharadas de harina",
+            "2 cucharadas de perejil picado",
+            "Sal y pimienta al gusto",
+            "Aceite suficiente para cocinar"
+        ],
+        "tiempo": 30,
+        "nivel": "Intermedio",
+        "descripcion": "Croquetas doradas de arroz con queso y hierbas, crujientes por fuera y suaves por dentro.",
+        "instrucciones": [
+            "Coloca el arroz frío en un recipiente.",
+            "Agrega el huevo, el queso, la harina, el perejil, la sal y la pimienta.",
+            "Mezcla hasta integrar los ingredientes.",
+            "Forma bolitas o cilindros con la preparación.",
+            "Pasa cada croqueta por el pan molido.",
+            "Calienta un poco de aceite en una sartén.",
+            "Cocina las croquetas por todos sus lados hasta que estén doradas y calientes en el centro.",
+            "Colócalas sobre papel absorbente y sirve."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Ensalada Fría de Arroz con Atún",
+        "ingredientes": [
+            "2 tazas de arroz cocido y frío",
+            "1 lata de atún escurrido",
+            "1/2 taza de elote",
+            "1/2 pepino",
+            "1 jitomate",
+            "2 cucharadas de mayonesa",
+            "1 cucharada de jugo de limón",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "descripcion": "Ensalada fresca de arroz con atún, elote y verduras, acompañada de un aderezo ligero.",
+        "instrucciones": [
+            "Lava y corta el pepino y el jitomate en cubos pequeños.",
+            "Coloca el arroz frío en un recipiente amplio.",
+            "Agrega el atún escurrido, el elote, el pepino y el jitomate.",
+            "En otro recipiente mezcla la mayonesa con el jugo de limón.",
+            "Incorpora el aderezo a la ensalada.",
+            "Sazona con sal y pimienta.",
+            "Mezcla suavemente y conserva refrigerada hasta servir."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Almuerzo"
+    },
+    {
+        "nombre": "Pastel Salado de Arroz al Horno",
+        "ingredientes": [
+            "2 tazas de arroz cocido",
+            "3 huevos",
+            "1/2 taza de leche",
+            "1/2 taza de crema",
+            "1 taza de queso rallado",
+            "1 zanahoria rallada",
+            "1/2 taza de chícharos cocidos",
+            "1/4 de cebolla picada",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 45,
+        "nivel": "Intermedio",
+        "descripcion": "Pastel horneado de arroz con verduras, huevo y queso, con una superficie dorada y gratinada.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C.",
+            "Engrasa un molde para horno.",
+            "Bate los huevos con la leche y la crema.",
+            "Agrega el arroz, la zanahoria, los chícharos y la cebolla.",
+            "Incorpora el queso rallado y sazona con sal y pimienta.",
+            "Vierte la mezcla en el molde.",
+            "Hornea durante 25 a 30 minutos, hasta que el centro esté firme y la superficie dorada.",
+            "Deja reposar unos minutos antes de cortar y servir."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Pimientos Rellenos de Arroz",
+        "ingredientes": [
+            "4 pimientos morrones",
+            "2 tazas de arroz cocido",
+            "2 jitomates",
+            "1/4 de cebolla",
+            "1 diente de ajo",
+            "1/2 taza de queso rallado",
+            "1 cucharada de aceite",
+            "1/2 cucharadita de orégano",
+            "Sal y pimienta al gusto"
+        ],
+        "tiempo": 45,
+        "nivel": "Intermedio",
+        "descripcion": "Pimientos horneados rellenos de arroz sazonado con jitomate, ajo, cebolla y queso.",
+        "instrucciones": [
+            "Precalienta el horno a 180 °C.",
+            "Corta la parte superior de los pimientos y retira las semillas.",
+            "Pica la cebolla, el ajo y los jitomates.",
+            "Calienta el aceite en una sartén y sofríe la cebolla y el ajo.",
+            "Agrega los jitomates, el orégano, la sal y la pimienta.",
+            "Incorpora el arroz cocido y mezcla.",
+            "Rellena los pimientos con la preparación.",
+            "Colócalos en un recipiente para horno y agrega queso encima.",
+            "Hornea durante 25 a 30 minutos, hasta que los pimientos estén suaves."
+        ],
+        "categoria": "Comida",
+        "subcategoria": "Cena"
+    },
+    {
+        "nombre": "Tortitas de Arroz con Queso y Hierbas",
+        "ingredientes": [
+            "2 tazas de arroz cocido",
+            "1 huevo",
+            "1/2 taza de queso rallado",
+            "3 cucharadas de harina",
+            "2 cucharadas de perejil o cilantro picado",
+            "1/2 cucharadita de ajo en polvo",
+            "Sal y pimienta al gusto",
+            "2 cucharadas de aceite"
+        ],
+        "tiempo": 25,
+        "nivel": "Principiante",
+        "descripcion": "Tortitas doradas de arroz con queso y hierbas, fáciles de preparar y perfectas como botana.",
+        "instrucciones": [
+            "Coloca el arroz cocido en un recipiente.",
+            "Agrega el huevo, el queso, la harina y las hierbas.",
+            "Sazona con ajo en polvo, sal y pimienta.",
+            "Mezcla hasta obtener una preparación que pueda moldearse.",
+            "Forma pequeñas tortitas con las manos.",
+            "Calienta el aceite en una sartén.",
+            "Cocina las tortitas por ambos lados hasta que estén doradas y calientes en el centro.",
+            "Retira el exceso de aceite y sirve."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "Arroz con Leche Tradicional",
+        "ingredientes": [
+            "1 taza de arroz",
+            "4 tazas de leche",
+            "2 tazas de agua",
+            "1 raja de canela",
+            "1/2 taza de azúcar",
+            "1 cucharadita de vainilla",
+            "1 tira de cáscara de naranja o limón (opcional)",
+            "Canela en polvo al gusto"
+        ],
+        "tiempo": 45,
+        "nivel": "Principiante",
+        "descripcion": "Postre tradicional y cremoso de arroz cocido lentamente con leche, canela y vainilla.",
+        "instrucciones": [
+            "Enjuaga el arroz y colócalo en una olla con el agua y la raja de canela.",
+            "Cocina a fuego medio hasta que el arroz comience a suavizarse.",
+            "Agrega la leche y la cáscara de naranja o limón si la utilizas.",
+            "Cocina a fuego bajo, removiendo frecuentemente para evitar que se pegue.",
+            "Cuando el arroz esté suave, incorpora el azúcar y la vainilla.",
+            "Continúa cocinando hasta obtener una consistencia cremosa.",
+            "Retira la raja de canela y la cáscara.",
+            "Sirve tibio o frío con canela en polvo."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "Pastelitos Crujientes de Arroz Inflado y Chocolate",
+        "ingredientes": [
+            "3 tazas de arroz inflado",
+            "200 g de chocolate para derretir",
+            "2 cucharadas de mantequilla",
+            "2 cucharadas de crema de cacahuate (opcional)"
+        ],
+        "tiempo": 20,
+        "nivel": "Principiante",
+        "descripcion": "Bocaditos crujientes de arroz inflado cubiertos con chocolate, ideales para disfrutar como postre.",
+        "instrucciones": [
+            "Trocea el chocolate y colócalo en un recipiente resistente al calor.",
+            "Agrega la mantequilla y derrite a baño María o en intervalos cortos en el microondas.",
+            "Incorpora la crema de cacahuate si deseas utilizarla.",
+            "Agrega el arroz inflado y mezcla hasta cubrirlo con el chocolate.",
+            "Distribuye la preparación en moldes pequeños o en un recipiente forrado con papel para hornear.",
+            "Presiona ligeramente para compactar la mezcla.",
+            "Refrigera hasta que el chocolate esté firme.",
+            "Desmolda y corta en porciones."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },   
 {
     "nombre": "Salmón glaseado con miel, ajo y soya",
     "ingredientes": [
