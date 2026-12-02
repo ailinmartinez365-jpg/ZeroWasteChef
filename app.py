@@ -736,7 +736,7 @@ with pestaña_familia:
     )
 
     recetas_familia_filtradas = [
-        receta for receta in familia
+        receta for receta in recetas_familia.familia
         if receta.get("categoria") == categoria_familia
         or receta.get("subcategoria") == categoria_familia
     ]
