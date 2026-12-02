@@ -1,6 +1,408 @@
 recetas = [
 
     # ==================== COMIDA ====================
+        {
+        "nombre": "GALLETAS DE AZÚCAR CLÁSICAS",
+        "imagen": "imagenes/galletas_azucar_clasicas.png",
+        "ingredientes": [
+            "2 Tazas de harina de trigo",
+            "1/2 Taza de mantequilla a temperatura ambiente",
+            "3/4 De taza de azúcar",
+            "1 Huevo",
+            "1 Cucharadita de vainilla",
+            "1/2 Cucharadita de polvo para hornear",
+            "1 Pizca de sal",
+            "Azúcar para espolvorear (opcional)"
+        ],
+        "tiempo": 30,
+        "nivel": "Explorador",
+        "descripcion": "Galletas clásicas de mantequilla y vainilla, suaves por dentro y ligeramente crujientes.",
+        "instrucciones": [
+            "Precalentar el horno a 180 °C y preparar una charola con papel para hornear.",
+            "Batir la mantequilla con el azúcar hasta obtener una mezcla cremosa.",
+            "Agregar el huevo y la vainilla; mezclar hasta integrar.",
+            "Incorporar la harina, el polvo para hornear y la sal hasta formar una masa.",
+            "Formar bolitas, colocarlas en la charola y aplanarlas ligeramente.",
+            "Espolvorear con un poco de azúcar si se desea.",
+            "Hornear de 10 a 12 minutos, hasta que los bordes estén ligeramente dorados.",
+            "Dejar enfriar antes de retirar de la charola."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "MERENGUES HORNEADOS (SUSPIROS)",
+        "imagen": "imagenes/merengues_horneados_suspiros.png",
+        "ingredientes": [
+            "2 Claras de huevo",
+            "1/2 Taza de azúcar",
+            "1/2 Cucharadita de vainilla (opcional)"
+        ],
+        "tiempo": 100,
+        "nivel": "Intermedio",
+        "descripcion": "Pequeños merengues ligeros y crujientes, preparados con claras batidas y azúcar.",
+        "instrucciones": [
+            "Precalentar el horno a 100 °C y cubrir una charola con papel para hornear.",
+            "Colocar las claras en un recipiente limpio y seco.",
+            "Batir hasta que comiencen a formar espuma.",
+            "Agregar el azúcar poco a poco mientras se continúa batiendo, hasta obtener picos firmes y brillantes.",
+            "Incorporar la vainilla si se desea.",
+            "Colocar pequeñas porciones sobre la charola con ayuda de una cuchara o manga pastelera.",
+            "Hornear de 75 a 90 minutos, hasta que estén secos y se desprendan fácilmente del papel.",
+            "Apagar el horno y dejar enfriar los merengues dentro con la puerta entreabierta."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "CARAMELO DURO O PALETAS ARTESANALES",
+        "imagen": "imagenes/caramelo_duro_paletas_artesanales.png",
+        "ingredientes": [
+            "1 Taza de azúcar",
+            "1/4 De taza de agua",
+            "1/2 Cucharadita de vainilla o canela (opcional)",
+            "Una pizca de sal (opcional)",
+            "Palitos para paleta y moldes resistentes al calor"
+        ],
+        "tiempo": 25,
+        "nivel": "Experto",
+        "descripcion": "Caramelos duros preparados con azúcar fundida y un toque opcional de sabor.",
+        "instrucciones": [
+            "Preparar moldes resistentes al calor y colocar los palitos para paleta.",
+            "Con ayuda de una persona adulta, poner el azúcar y el agua en una olla pequeña.",
+            "Calentar a fuego medio sin revolver, hasta que el azúcar se disuelva y tome un tono ámbar claro.",
+            "Retirar del fuego y agregar con cuidado la vainilla, la canela o la sal, si se desea.",
+            "Verter la mezcla caliente en los moldes con mucho cuidado, sin tocarla.",
+            "Dejar enfriar completamente hasta que los caramelos estén duros.",
+            "Desmoldar cuando estén fríos."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "FLAN CASERO CON CARAMELO",
+        "imagen": "imagenes/flan_casero_caramelo.png",
+        "ingredientes": [
+            "1/2 Taza de azúcar para el caramelo",
+            "4 Huevos",
+            "2 Tazas de leche",
+            "1/2 Taza de leche condensada",
+            "1 Cucharadita de vainilla"
+        ],
+        "tiempo": 70,
+        "nivel": "Explorador",
+        "descripcion": "Flan suave de leche y vainilla cubierto con caramelo líquido.",
+        "instrucciones": [
+            "Con ayuda de una persona adulta, calentar el azúcar en una sartén hasta que se derrita y tome un tono ámbar.",
+            "Verter cuidadosamente el caramelo en el fondo de un molde y dejar que se distribuya.",
+            "Batir los huevos con la leche, la leche condensada y la vainilla.",
+            "Verter la mezcla en el molde sobre el caramelo.",
+            "Colocar el molde dentro de una bandeja con agua caliente para cocinar a baño María.",
+            "Hornear a 180 °C durante 45 a 55 minutos, hasta que el centro esté casi firme.",
+            "Dejar enfriar y refrigerar por lo menos 3 horas.",
+            "Pasar un cuchillo por el borde y desmoldar con cuidado."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "CREMA CATALANA O CRÈME BRÛLÉE",
+        "imagen": "imagenes/crema_catalana_creme_brulee.png",
+        "ingredientes": [
+            "2 Tazas de leche o crema para batir",
+            "4 Yemas de huevo",
+            "1/3 De taza de azúcar",
+            "1 Cucharadita de vainilla",
+            "1 Cucharadita de ralladura de limón o naranja (opcional)",
+            "Azúcar extra para caramelizar"
+        ],
+        "tiempo": 45,
+        "nivel": "Experto",
+        "descripcion": "Natilla cremosa con una fina capa de azúcar caramelizada en la superficie.",
+        "instrucciones": [
+            "Precalentar el horno a 150 °C y preparar recipientes resistentes al calor.",
+            "Calentar la leche o crema con la vainilla y la ralladura, sin dejar que hierva.",
+            "Batir las yemas con el azúcar hasta integrar.",
+            "Agregar poco a poco la leche caliente a las yemas, mezclando constantemente.",
+            "Repartir la mezcla en los recipientes y colocarlos en una bandeja con agua caliente.",
+            "Hornear de 30 a 35 minutos, hasta que la crema esté cuajada pero aún tiemble ligeramente en el centro.",
+            "Dejar enfriar y refrigerar hasta que estén bien frías.",
+            "Antes de servir, espolvorear una capa fina de azúcar y caramelizarla con ayuda de una persona adulta."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "ARROZ CON LECHE TRADICIONAL",
+        "imagen": "imagenes/arroz_con_leche_tradicional.png",
+        "ingredientes": [
+            "1/2 Taza de arroz",
+            "4 Tazas de leche",
+            "1/2 Taza de agua",
+            "1/3 De taza de azúcar o leche condensada al gusto",
+            "1 Raja de canela",
+            "1 Cucharadita de vainilla (opcional)",
+            "Canela molida para servir"
+        ],
+        "tiempo": 40,
+        "nivel": "Principiante",
+        "descripcion": "Postre cremoso de arroz cocido lentamente en leche con canela.",
+        "instrucciones": [
+            "Enjuagar el arroz y colocarlo en una olla con el agua y la raja de canela.",
+            "Cocinar a fuego medio hasta que el arroz absorba casi toda el agua.",
+            "Agregar la leche y cocinar a fuego bajo, revolviendo ocasionalmente.",
+            "Cuando el arroz esté suave, añadir el azúcar o la leche condensada.",
+            "Cocinar unos minutos más hasta obtener una consistencia cremosa.",
+            "Agregar la vainilla si se desea y retirar la raja de canela.",
+            "Servir tibio o frío, espolvoreado con canela molida."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "PLÁTANOS CARAMELIZADOS AL SARTÉN",
+        "imagen": "imagenes/platanos_caramelizados_sarten.png",
+        "ingredientes": [
+            "2 Plátanos maduros pero firmes",
+            "1 Cucharada de mantequilla",
+            "2 Cucharadas de azúcar",
+            "1/4 De cucharadita de canela molida",
+            "1 Cucharadita de jugo de limón (opcional)"
+        ],
+        "tiempo": 12,
+        "nivel": "Principiante",
+        "descripcion": "Rebanadas de plátano doradas en mantequilla con una cubierta dulce de canela.",
+        "instrucciones": [
+            "Pelar los plátanos y cortarlos en rebanadas gruesas o a lo largo.",
+            "Derretir la mantequilla en una sartén a fuego medio-bajo.",
+            "Agregar los plátanos y dorarlos por ambos lados.",
+            "Espolvorear el azúcar y la canela sobre los plátanos.",
+            "Cocinar unos minutos más, volteándolos con cuidado, hasta que el azúcar forme un glaseado.",
+            "Agregar el jugo de limón si se desea y servir calientes."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "CHURROS O BUÑUELOS CON AZÚCAR Y CANELA",
+        "imagen": "imagenes/churros_bunuelos_azucar_canela.png",
+        "ingredientes": [
+            "1 Taza de agua",
+            "2 Cucharadas de mantequilla",
+            "1 Taza de harina de trigo",
+            "1 Huevo",
+            "1 Pizca de sal",
+            "Aceite para freír",
+            "1/2 Taza de azúcar",
+            "1 Cucharadita de canela molida"
+        ],
+        "tiempo": 35,
+        "nivel": "Experto",
+        "descripcion": "Masa frita dorada y crujiente, cubierta con azúcar y canela.",
+        "instrucciones": [
+            "Calentar el agua con la mantequilla y la sal hasta que la mantequilla se derrita.",
+            "Retirar del fuego y agregar la harina de una sola vez; mezclar hasta formar una masa.",
+            "Dejar que la masa se entibie y agregar el huevo, mezclando hasta integrarlo.",
+            "Colocar la masa en una manga resistente con una boquilla adecuada.",
+            "Con ayuda de una persona adulta, calentar el aceite en una olla profunda.",
+            "Formar porciones de masa y freírlas hasta que estén doradas y cocidas.",
+            "Escurrir sobre papel absorbente.",
+            "Mezclar el azúcar con la canela y cubrir los churros o buñuelos cuando estén tibios."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "MANZANAS ACARAMELADAS",
+        "imagen": "imagenes/manzanas_acarameladas.png",
+        "ingredientes": [
+            "4 Manzanas pequeñas",
+            "1 Taza de azúcar",
+            "1/4 De taza de agua",
+            "1/4 De taza de jarabe de maíz (opcional)",
+            "4 Palitos resistentes"
+        ],
+        "tiempo": 30,
+        "nivel": "Experto",
+        "descripcion": "Manzanas cubiertas con una capa dulce y brillante de caramelo.",
+        "instrucciones": [
+            "Lavar y secar completamente las manzanas; retirar los tallos y colocar los palitos.",
+            "Preparar una bandeja con papel para hornear.",
+            "Con ayuda de una persona adulta, calentar el azúcar, el agua y el jarabe de maíz en una olla.",
+            "Dejar que la mezcla hierva sin revolver hasta alcanzar un tono ámbar.",
+            "Retirar del fuego y, con mucho cuidado, cubrir cada manzana con el caramelo.",
+            "Colocar las manzanas sobre la bandeja y dejar enfriar completamente antes de servir."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "PERAS POCHADAS CON ESPECIAS",
+        "imagen": "imagenes/peras_pochadas_especias.png",
+        "ingredientes": [
+            "4 Peras firmes",
+            "3 Tazas de agua",
+            "1/2 Taza de azúcar",
+            "1 Raja de canela",
+            "2 Clavos de olor",
+            "1 Cucharadita de vainilla",
+            "1 Cucharada de jugo de limón"
+        ],
+        "tiempo": 35,
+        "nivel": "Explorador",
+        "descripcion": "Peras cocidas suavemente en un almíbar aromático de canela y especias.",
+        "instrucciones": [
+            "Pelar las peras y dejar el tallo si se desea.",
+            "Colocar en una olla el agua, el azúcar, la canela, los clavos, la vainilla y el jugo de limón.",
+            "Calentar hasta que el azúcar se disuelva.",
+            "Agregar las peras y cocinar a fuego bajo de 20 a 25 minutos, volteándolas ocasionalmente.",
+            "Comprobar que estén suaves al pincharlas con un tenedor, sin que se deshagan.",
+            "Retirar las especias y servir las peras tibias o frías con un poco del almíbar."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "NATILLAS O PUDÍN CASERO",
+        "imagen": "imagenes/natillas_pudin_casero.png",
+        "ingredientes": [
+            "2 Tazas de leche",
+            "1/4 De taza de azúcar",
+            "2 Yemas de huevo",
+            "2 Cucharadas de fécula de maíz",
+            "1 Cucharadita de vainilla",
+            "1 Tira de cáscara de limón o naranja (opcional)"
+        ],
+        "tiempo": 20,
+        "nivel": "Explorador",
+        "descripcion": "Postre de cuchara suave y espeso, aromatizado con vainilla o cítricos.",
+        "instrucciones": [
+            "Separar un poco de la leche y mezclarla con las yemas y la fécula de maíz.",
+            "Calentar el resto de la leche con el azúcar y la cáscara de limón o naranja.",
+            "Cuando esté caliente, retirar la cáscara y agregar poco a poco la mezcla de yemas, revolviendo constantemente.",
+            "Cocinar a fuego bajo sin dejar de mover, hasta que espese.",
+            "Retirar del fuego y agregar la vainilla.",
+            "Repartir en recipientes y dejar enfriar.",
+            "Refrigerar antes de servir."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "JARABE NATURAL O ALMÍBAR SIMPLE",
+        "imagen": "imagenes/jarabe_natural_almibar_simple.png",
+        "ingredientes": [
+            "1 Taza de azúcar",
+            "1 Taza de agua"
+        ],
+        "tiempo": 10,
+        "nivel": "Principiante",
+        "descripcion": "Jarabe sencillo de azúcar y agua para endulzar bebidas o humedecer pasteles.",
+        "instrucciones": [
+            "Colocar el agua y el azúcar en una olla pequeña.",
+            "Calentar a fuego medio, revolviendo hasta que el azúcar se disuelva por completo.",
+            "Retirar del fuego sin dejar que hierva demasiado.",
+            "Dejar enfriar completamente.",
+            "Guardar en un recipiente limpio y refrigerar."
+        ],
+        "categoria": "Bebidas",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "CAFÉ DALGONA O CAFÉ BATIDO",
+        "imagen": "imagenes/cafe_dalgona_batido.png",
+        "ingredientes": [
+            "2 Cucharadas de café soluble",
+            "2 Cucharadas de azúcar",
+            "2 Cucharadas de agua caliente",
+            "1 Taza de leche fría o caliente",
+            "Hielo (opcional)"
+        ],
+        "tiempo": 10,
+        "nivel": "Principiante",
+        "descripcion": "Café espumoso preparado al batir café soluble, azúcar y agua, servido sobre leche.",
+        "instrucciones": [
+            "Colocar el café soluble, el azúcar y el agua caliente en un recipiente.",
+            "Batir con una batidora o batidor manual hasta obtener una crema espesa y espumosa.",
+            "Llenar un vaso con leche fría o caliente.",
+            "Agregar hielo si se desea.",
+            "Colocar la espuma de café sobre la leche y mezclar antes de beber."
+        ],
+        "categoria": "Bebidas",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "FRUTOS SECOS GARAPIÑADOS",
+        "imagen": "imagenes/frutos_secos_garapinados.png",
+        "ingredientes": [
+            "1 Taza de cacahuates, nueces o almendras",
+            "1/2 Taza de azúcar",
+            "2 Cucharadas de agua",
+            "1/4 De cucharadita de canela molida (opcional)",
+            "1 Pizca de sal (opcional)"
+        ],
+        "tiempo": 20,
+        "nivel": "Explorador",
+        "descripcion": "Frutos secos cubiertos con una capa dulce y crujiente de azúcar caramelizada.",
+        "instrucciones": [
+            "Preparar una charola con papel para hornear.",
+            "Colocar los frutos secos, el azúcar y el agua en una sartén.",
+            "Cocinar a fuego medio, revolviendo constantemente, hasta que el azúcar se vuelva arenosa y cubra los frutos secos.",
+            "Continuar moviendo hasta que el azúcar se derrita parcialmente y se adhiera a los frutos secos.",
+            "Agregar la canela o la sal si se desea.",
+            "Extender sobre la charola y dejar enfriar completamente antes de separar y servir."
+        ],
+        "categoria": "Extras",
+        "subcategoria": "Botanas"
+    },
+    {
+        "nombre": "COMPOTA O MERMELADA RÁPIDA DE FRUTA",
+        "imagen": "imagenes/compota_mermelada_rapida_fruta.png",
+        "ingredientes": [
+            "2 Tazas de fruta picada (fresa, manzana, durazno u otra)",
+            "1/4 De taza de azúcar",
+            "1 Cucharada de jugo de limón",
+            "2 Cucharadas de agua (si se necesita)"
+        ],
+        "tiempo": 25,
+        "nivel": "Principiante",
+        "descripcion": "Fruta cocida lentamente con azúcar y limón hasta formar una preparación espesa para untar.",
+        "instrucciones": [
+            "Lavar la fruta y cortarla en trozos pequeños.",
+            "Colocar la fruta, el azúcar y el jugo de limón en una olla pequeña.",
+            "Cocinar a fuego bajo, revolviendo ocasionalmente, hasta que la fruta suelte sus jugos.",
+            "Aplastar ligeramente la fruta con una cuchara si se desea una textura más uniforme.",
+            "Cocinar hasta que la mezcla espese; agregar un poco de agua si se pega.",
+            "Dejar enfriar y servir con pan, yogur o hot cakes.",
+            "Guardar las sobras en un recipiente limpio dentro del refrigerador."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
+    {
+        "nombre": "SALSA DE CARAMELO SUAVE",
+        "imagen": "imagenes/salsa_caramelo_suave.png",
+        "ingredientes": [
+            "1 Taza de azúcar",
+            "1/4 De taza de agua",
+            "3 Cucharadas de mantequilla",
+            "1/2 Taza de crema para batir",
+            "1 Pizca de sal (opcional)"
+        ],
+        "tiempo": 15,
+        "nivel": "Experto",
+        "descripcion": "Salsa dulce y brillante de caramelo, ideal para acompañar helados, fruta o pasteles.",
+        "instrucciones": [
+            "Con ayuda de una persona adulta, colocar el azúcar y el agua en una olla pequeña.",
+            "Calentar a fuego medio sin revolver hasta que el azúcar se derrita y tome un tono ámbar.",
+            "Retirar del fuego y agregar la mantequilla con cuidado, mezclando hasta que se derrita.",
+            "Añadir lentamente la crema, mezclando con cuidado porque la preparación puede burbujear intensamente.",
+            "Regresar a fuego bajo y revolver hasta obtener una salsa uniforme.",
+            "Agregar la sal si se desea y dejar enfriar antes de servir."
+        ],
+        "categoria": "Postres",
+        "subcategoria": ""
+    },
     {
         "nombre": "POLLO EN CREMA",
         "imagen": "imagenes/pollo_crema.png",
