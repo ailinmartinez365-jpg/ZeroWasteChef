@@ -729,7 +729,7 @@ recetas = [
         "categoria": "Extras",
         "subcategoria": "Fit"
     },
-        {
+    {
         "nombre": "GALLETAS DE AVENA",
         "imagen": "imagenes/galletas_avena.png",
         "ingredientes":[
@@ -752,7 +752,7 @@ recetas = [
         "categoria": "Extras",
         "subcategoria": "Fit"
     },
-        {
+    {
         "nombre": "Torrejas de espinaca",
         "imagen": "imagenes/torrejas_espinaca.png",
         "ingredientes": [
