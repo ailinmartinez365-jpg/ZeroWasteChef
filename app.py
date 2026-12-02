@@ -210,8 +210,11 @@ pestaña_menu, pestaña_buscador, pestaña_familia, pestaña_temporada = st.tabs
 # BUSCADOR
 
 with pestaña_buscador:
-    todas_las_recetas = modulo_recetas.recetas + recetas_familia.familia + temporada
-
+    todas_las_recetas = (
+        modulo_recetas.recetas
+        + recetas_familia.familia
+        + recetas_temporada.temporada
+    )
     st.subheader("¿Qué ingredientes tienes?")
 
     entrada = st.text_input(
