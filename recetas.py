@@ -508,7 +508,7 @@ recetas = [
         "descripcion": "Pasta con salsa cremosa y queso.",
         "instrucciones": [],
         "categoria": "Comida",
-        "subcategoria": ""
+        "subcategoria": "Almuerzo"
     },
     {
         "nombre": "Arroz con verduras",
