@@ -1914,6 +1914,444 @@ recetas = [
             "Servir caliente y cubrir las piezas con la salsa de mostaza y hierbas."
         ],
         "categoria": "Comida"
-    }
+    },
     
+{
+    "nombre": "Salmón glaseado con miel, ajo y soya",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "2 cucharadas de miel",
+        "2 dientes de ajo picados",
+        "2 cucharadas de salsa de soya",
+        "1 cucharadita de jengibre rallado o vinagre",
+        "1 cucharadita de ajonjolí",
+        "Aceite",
+        "Pimienta"
+    ],
+    "tiempo": 25,
+    "nivel": "Intermedio",
+    "descripcion": "Filetes de salmón dorados en sartén y cubiertos con un glaseado dulce y salado de miel, ajo y soya.",
+    "instrucciones": [
+        "Sazona los filetes de salmón con pimienta.",
+        "Calienta un poco de aceite en una sartén.",
+        "Dora el salmón por ambos lados hasta que esté completamente cocido.",
+        "En un recipiente mezcla la miel, la salsa de soya, el ajo y el jengibre o vinagre.",
+        "Vierte la mezcla en la sartén y cocina a fuego bajo hasta formar un glaseado.",
+        "Baña los filetes con la salsa.",
+        "Sirve y espolvorea ajonjolí."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Salmón al horno con limón, mantequilla y eneldo",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "1 limón",
+        "2 cucharadas de mantequilla o aceite de oliva",
+        "2 dientes de ajo",
+        "Sal",
+        "Pimienta",
+        "Eneldo o perejil"
+    ],
+    "tiempo": 30,
+    "nivel": "Principiante",
+    "descripcion": "Salmón horneado con mantequilla, ajo, limón y hierbas aromáticas, ideal para una comida ligera.",
+    "instrucciones": [
+        "Precalienta el horno a 180 °C.",
+        "Coloca los filetes de salmón en un recipiente para horno.",
+        "Agrega sal, pimienta y ajo picado.",
+        "Coloca encima pequeñas porciones de mantequilla y rodajas de limón.",
+        "Espolvorea eneldo o perejil.",
+        "Hornea aproximadamente de 15 a 20 minutos, hasta que el salmón esté completamente cocido.",
+        "Sirve acompañado de tus guarniciones favoritas."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Salmón en costra de mostaza y hierbas",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "2 cucharadas de mostaza",
+        "1/2 taza de pan molido o panko",
+        "1 cucharadita de hierbas secas",
+        "1 cucharada de aceite de oliva",
+        "Sal",
+        "Pimienta"
+    ],
+    "tiempo": 30,
+    "nivel": "Intermedio",
+    "descripcion": "Filetes de salmón cubiertos con mostaza y una costra crujiente de pan molido y hierbas.",
+    "instrucciones": [
+        "Precalienta el horno a 190 °C.",
+        "Coloca los filetes en una charola para horno.",
+        "Unta mostaza sobre la parte superior de cada filete.",
+        "Mezcla el pan molido con las hierbas, el aceite, la sal y la pimienta.",
+        "Distribuye la mezcla sobre el salmón y presiona ligeramente.",
+        "Hornea durante 15 a 20 minutos o hasta que esté completamente cocido y la cubierta esté dorada.",
+        "Sirve caliente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Salmón a la naranja con toque picante",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "1 naranja",
+        "2 dientes de ajo",
+        "1 cucharada de miel",
+        "1/2 cucharadita de hojuelas de chile o chile en polvo",
+        "1 cucharada de aceite",
+        "Sal",
+        "Pimienta"
+    ],
+    "tiempo": 25,
+    "nivel": "Intermedio",
+    "descripcion": "Salmón preparado con una salsa de naranja, miel, ajo y chile que combina sabores dulces, cítricos y ligeramente picantes.",
+    "instrucciones": [
+        "Exprime la naranja y reserva un poco de su ralladura.",
+        "Sazona los filetes con sal y pimienta.",
+        "Calienta aceite en una sartén y cocina el salmón por ambos lados.",
+        "Mezcla el jugo de naranja con el ajo picado, la miel y el chile.",
+        "Vierte la salsa sobre el salmón.",
+        "Cocina a fuego bajo hasta que la salsa reduzca y el pescado esté completamente cocido.",
+        "Agrega un poco de ralladura de naranja antes de servir."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Salmón en papel aluminio con verduras",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "1 calabacita",
+        "1 zanahoria",
+        "1 taza de jitomates cherry",
+        "1/2 taza de espárragos",
+        "1 limón",
+        "2 cucharadas de aceite de oliva",
+        "Sal",
+        "Pimienta",
+        "Especias al gusto"
+    ],
+    "tiempo": 35,
+    "nivel": "Principiante",
+    "descripcion": "Filetes de salmón horneados con verduras y limón en paquetes de aluminio que conservan sus jugos y aromas.",
+    "instrucciones": [
+        "Precalienta el horno a 190 °C.",
+        "Corta la calabacita y la zanahoria en trozos pequeños.",
+        "Coloca cada filete sobre una hoja de papel aluminio.",
+        "Distribuye las verduras alrededor del pescado.",
+        "Agrega aceite de oliva, jugo de limón, sal, pimienta y especias.",
+        "Cierra los paquetes de aluminio dejando espacio para el vapor.",
+        "Hornea aproximadamente de 20 a 25 minutos, hasta que el salmón esté completamente cocido.",
+        "Abre los paquetes con cuidado por el vapor caliente y sirve."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Poke bowl de salmón cocido",
+    "ingredientes": [
+        "200 g de salmón",
+        "1 taza de arroz cocido",
+        "1/2 aguacate",
+        "1/2 pepino",
+        "1/2 mango",
+        "1 cucharada de salsa de soya",
+        "1 cucharadita de aceite de ajonjolí",
+        "1/2 limón",
+        "Ajonjolí"
+    ],
+    "tiempo": 30,
+    "nivel": "Explorador",
+    "descripcion": "Bowl colorido de arroz con salmón cocido, aguacate, pepino y mango, acompañado de un aderezo de soya y limón.",
+    "instrucciones": [
+        "Cocina el arroz y reserva.",
+        "Cocina el salmón en una sartén hasta que esté completamente cocido.",
+        "Corta el salmón en cubos.",
+        "Mezcla la salsa de soya con el aceite de ajonjolí y el jugo de limón.",
+        "Corta el aguacate, el pepino y el mango en trozos.",
+        "Coloca el arroz en un recipiente amplio.",
+        "Distribuye encima el salmón y las frutas y verduras.",
+        "Agrega el aderezo y espolvorea ajonjolí."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Tacos de salmón crujiente",
+    "ingredientes": [
+        "300 g de salmón",
+        "4 tortillas de maíz",
+        "1 taza de repollo o col morada",
+        "1/2 taza de pan molido",
+        "1 huevo",
+        "1/2 taza de yogur natural",
+        "1 limón",
+        "1 cucharadita de chipotle",
+        "Sal",
+        "Pimienta",
+        "Aceite"
+    ],
+    "tiempo": 35,
+    "nivel": "Intermedio",
+    "descripcion": "Tacos de salmón dorado con repollo fresco y un aderezo cremoso de yogur, chipotle y limón.",
+    "instrucciones": [
+        "Corta el salmón en tiras o trozos pequeños.",
+        "Pasa los trozos por huevo batido y después por pan molido.",
+        "Dóralos en una sartén con un poco de aceite hasta que estén completamente cocidos.",
+        "Mezcla el yogur con el chipotle y el jugo de limón.",
+        "Calienta las tortillas de maíz.",
+        "Coloca el salmón sobre las tortillas.",
+        "Agrega repollo y aderezo al gusto.",
+        "Sirve inmediatamente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Tostadas de salmón cítrico",
+    "ingredientes": [
+        "250 g de salmón completamente cocido y frío",
+        "4 tostadas",
+        "1 pepino",
+        "1/4 de cebolla morada",
+        "1 jitomate",
+        "1/2 aguacate",
+        "2 limones",
+        "Cilantro",
+        "Chile al gusto",
+        "Sal"
+    ],
+    "tiempo": 20,
+    "nivel": "Explorador",
+    "descripcion": "Tostadas frescas con salmón cocido, verduras picadas, aguacate, cilantro y jugo de limón.",
+    "instrucciones": [
+        "Desmenuza el salmón previamente cocido y enfriado.",
+        "Corta el pepino, el jitomate, la cebolla y el aguacate en cubos pequeños.",
+        "Coloca el salmón en un recipiente.",
+        "Agrega las verduras picadas y el cilantro.",
+        "Incorpora el jugo de limón, la sal y el chile.",
+        "Mezcla cuidadosamente.",
+        "Distribuye la preparación sobre las tostadas.",
+        "Sirve inmediatamente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Ensalada tibia con salmón a la plancha",
+    "ingredientes": [
+        "2 filetes de salmón",
+        "2 tazas de hojas verdes",
+        "1/2 pepino",
+        "1 jitomate",
+        "1/2 aguacate",
+        "1/4 de taza de nueces o semillas",
+        "1 cucharada de mostaza",
+        "2 cucharadas de aceite de oliva",
+        "1 cucharada de vinagre balsámico",
+        "Sal",
+        "Pimienta"
+    ],
+    "tiempo": 25,
+    "nivel": "Principiante",
+    "descripcion": "Ensalada fresca de hojas verdes y verduras acompañada de salmón caliente a la plancha y vinagreta de mostaza.",
+    "instrucciones": [
+        "Lava y desinfecta las hojas verdes y las verduras.",
+        "Corta el pepino, el jitomate y el aguacate.",
+        "Sazona el salmón con sal y pimienta.",
+        "Cocina los filetes en una sartén hasta que estén completamente cocidos.",
+        "Mezcla la mostaza, el aceite de oliva y el vinagre balsámico para preparar la vinagreta.",
+        "Coloca las hojas verdes y las verduras en un recipiente.",
+        "Agrega las nueces o semillas.",
+        "Coloca el salmón encima y añade la vinagreta."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Pan tostado con salmón ahumado",
+    "ingredientes": [
+        "4 rebanadas de pan rústico",
+        "150 g de salmón ahumado",
+        "100 g de queso crema",
+        "1/4 de cebolla morada",
+        "1 limón",
+        "Eneldo",
+        "Pimienta"
+    ],
+    "tiempo": 15,
+    "nivel": "Principiante",
+    "descripcion": "Pan crujiente untado con queso crema y acompañado de salmón ahumado, cebolla morada, eneldo y limón.",
+    "instrucciones": [
+        "Tuesta las rebanadas de pan hasta que estén ligeramente doradas.",
+        "Unta una capa de queso crema sobre cada rebanada.",
+        "Coloca las láminas de salmón ahumado encima.",
+        "Corta la cebolla morada en aros finos.",
+        "Distribuye la cebolla sobre el salmón.",
+        "Agrega unas gotas de limón, eneldo y pimienta.",
+        "Sirve inmediatamente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Desayuno"
+},
+{
+    "nombre": "Pasta cremosa con salmón y espinacas",
+    "ingredientes": [
+        "200 g de pasta",
+        "200 g de salmón",
+        "1 taza de espinacas",
+        "1/2 taza de crema",
+        "2 dientes de ajo",
+        "2 cucharadas de queso crema",
+        "1/2 limón",
+        "Pimienta negra",
+        "Sal",
+        "Aceite"
+    ],
+    "tiempo": 30,
+    "nivel": "Intermedio",
+    "descripcion": "Pasta con trozos de salmón, espinacas y una salsa cremosa de ajo, queso y limón.",
+    "instrucciones": [
+        "Cuece la pasta siguiendo las indicaciones del paquete y reserva un poco del agua de cocción.",
+        "Cocina el salmón en una sartén hasta que esté completamente cocido.",
+        "Desmenuza el salmón en trozos medianos.",
+        "En otra sartén calienta un poco de aceite y sofríe el ajo picado.",
+        "Agrega las espinacas y cocina hasta que reduzcan su tamaño.",
+        "Incorpora la crema y el queso crema.",
+        "Añade un poco de agua de cocción si la salsa queda demasiado espesa.",
+        "Agrega el salmón y la pasta.",
+        "Termina con jugo de limón, sal y pimienta.",
+        "Mezcla y sirve caliente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Arroz frito con salmón y verduras",
+    "ingredientes": [
+        "2 tazas de arroz cocido frío",
+        "200 g de salmón",
+        "1 huevo",
+        "1 zanahoria",
+        "1/2 taza de chícharos",
+        "2 cucharadas de cebollín",
+        "2 cucharadas de salsa de soya",
+        "1 cucharadita de aceite de ajonjolí",
+        "Aceite"
+    ],
+    "tiempo": 25,
+    "nivel": "Intermedio",
+    "descripcion": "Arroz salteado con salmón, huevo y verduras, sazonado con salsa de soya y aceite de ajonjolí.",
+    "instrucciones": [
+        "Corta la zanahoria en cubos pequeños.",
+        "Cocina el salmón completamente en una sartén y desmenúzalo.",
+        "En otra sartén calienta un poco de aceite.",
+        "Agrega el huevo y revuelve hasta que esté cocido.",
+        "Incorpora la zanahoria y los chícharos.",
+        "Añade el arroz frío y mezcla.",
+        "Agrega el salmón, la salsa de soya y el aceite de ajonjolí.",
+        "Incorpora el cebollín picado.",
+        "Saltea unos minutos y sirve caliente."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Croquetas de salmón",
+    "ingredientes": [
+        "250 g de salmón cocido",
+        "1 huevo",
+        "1/2 taza de pan molido o avena",
+        "1/4 de cebolla",
+        "2 cucharadas de perejil",
+        "1 cucharadita de mostaza",
+        "1/2 limón",
+        "Sal",
+        "Pimienta",
+        "Aceite"
+    ],
+    "tiempo": 30,
+    "nivel": "Intermedio",
+    "descripcion": "Croquetas doradas elaboradas con salmón desmenuzado, huevo, pan molido, cebolla y perejil.",
+    "instrucciones": [
+        "Desmenuza el salmón previamente cocido.",
+        "Pica finamente la cebolla y el perejil.",
+        "Mezcla el salmón con el huevo, el pan molido, la cebolla y el perejil.",
+        "Agrega la mostaza, el jugo de limón, la sal y la pimienta.",
+        "Forma pequeñas croquetas con la mezcla.",
+        "Calienta un poco de aceite en una sartén.",
+        "Dora las croquetas por ambos lados hasta que estén firmes y calientes en el centro.",
+        "Colócalas sobre papel absorbente y sirve."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Almuerzo"
+},
+{
+    "nombre": "Pastel gratinado de salmón y papa",
+    "ingredientes": [
+        "300 g de salmón cocido",
+        "3 papas",
+        "1/2 taza de crema",
+        "1/2 taza de queso rallado",
+        "1/4 de cebolla",
+        "1 cucharada de mantequilla",
+        "Sal",
+        "Pimienta"
+    ],
+    "tiempo": 50,
+    "nivel": "Intermedio",
+    "descripcion": "Pastel casero de capas de papa y salmón desmenuzado, cubierto con crema y queso gratinado.",
+    "instrucciones": [
+        "Precalienta el horno a 180 °C.",
+        "Pela las papas y córtalas en rodajas delgadas.",
+        "Cuece las papas hasta que estén suaves pero conserven su forma.",
+        "Desmenuza el salmón previamente cocido.",
+        "Engrasa un recipiente para horno con mantequilla.",
+        "Coloca una capa de papa, una de salmón y un poco de cebolla picada.",
+        "Agrega crema, sal y pimienta.",
+        "Repite las capas hasta terminar los ingredientes.",
+        "Cubre con queso rallado.",
+        "Hornea hasta que el queso esté derretido y dorado."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+},
+{
+    "nombre": "Lasaña de salmón y espinacas",
+    "ingredientes": [
+        "200 g de láminas para lasaña",
+        "250 g de salmón cocido",
+        "1 taza de espinacas",
+        "1/2 taza de queso ricota o queso crema",
+        "1 taza de salsa bechamel",
+        "1 taza de queso rallado",
+        "1 diente de ajo",
+        "Sal",
+        "Pimienta"
+    ],
+    "tiempo": 55,
+    "nivel": "Experto",
+    "descripcion": "Lasaña horneada con capas de pasta, salmón desmenuzado, espinacas, queso y salsa blanca cremosa.",
+    "instrucciones": [
+        "Precalienta el horno a 180 °C.",
+        "Cocina las láminas de lasaña según las instrucciones del paquete, si es necesario.",
+        "Sofríe el ajo picado y agrega las espinacas.",
+        "Incorpora el salmón previamente cocido y desmenuzado.",
+        "Mezcla el relleno con el queso ricota o queso crema.",
+        "Coloca una capa de salsa bechamel en un recipiente para horno.",
+        "Agrega una capa de pasta y una parte del relleno.",
+        "Repite las capas hasta terminar los ingredientes.",
+        "Cubre con salsa bechamel y queso rallado.",
+        "Hornea durante 25 a 30 minutos hasta que esté caliente y gratinada.",
+        "Deja reposar unos minutos antes de servir."
+    ],
+    "categoria": "Comida",
+    "subcategoria": "Cena"
+}
+
 ]
