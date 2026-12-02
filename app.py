@@ -165,6 +165,7 @@ def mostrar_carruseles_por_nivel(lista_recetas, seccion):
 
             columnas = st.columns(3)
 
+            
             for posicion, receta in enumerate(
                 recetas_nivel[inicio:inicio + 3]
             ):
@@ -173,6 +174,23 @@ def mostrar_carruseles_por_nivel(lista_recetas, seccion):
 
                     with st.container(border=True):
 
+                        # NOMBRE DE LA RECETA
+                        st.subheader(receta["nombre"])
+
+                        # TIEMPO Y DIFICULTAD
+                        st.caption(
+                            f'{receta.get("tiempo", "No especificado")} minutos'
+                            f' · {receta.get("nivel", "No especificado")}'
+                        )
+
+                        # DESCRIPCIÓN
+                        st.write(
+                            receta.get("descripcion", "Una receta deliciosa para preparar en casa.")
+                        )
+
+                        st.divider()
+
+                        # BOTÓN PARA VER LA RECETA
                         with st.expander("Ver receta"):
 
                             st.write("**Ingredientes**")
