@@ -424,11 +424,6 @@ with pestaña_buscador:
 
                     st.markdown(f"**{receta['nombre']}**")
 
-                    ruta_imagen = os.path.join(
-                        os.path.dirname(__file__),
-                        receta["imagen"]
-                    )
-
                     if os.path.exists(ruta_imagen):
                         st.image(
                             ruta_imagen,
