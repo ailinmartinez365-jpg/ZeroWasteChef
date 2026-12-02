@@ -242,9 +242,7 @@ temporada = [
             "Prueba antes de agregar sal, ya que el bacalao y las aceitunas pueden aportar suficiente.",
             "Retira la hoja de laurel, agrega perejil picado y sirve caliente."
         ]
-    }
-]
-
+    },
     {
         "nombre": "Galletas de calabaza para Halloween",
         "imagen": "imagenes/galletas_calabaza.png",
