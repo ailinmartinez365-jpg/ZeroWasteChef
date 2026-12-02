@@ -478,7 +478,6 @@ familia = [
         ],
         "categoria": "En familia"
     },
-    familia.extend([
     {
         "nombre": "Brochetas de Fruta con Malvaviscos y Chocolate",
         "ingredientes": [
