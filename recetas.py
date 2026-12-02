@@ -840,4 +840,125 @@ recetas = [
         "categoria": "Bebidas",
         "subcategoria": ""
     },
+    [
+    {
+        "nombre": "ENSALADA RALLADA CÍTRICA CON PASAS Y NUEZ",
+        "imagen": "imagenes/ensalada rallada citrica con pasas y nuez.png",
+        "ingredientes": [
+            "2 Zanahorias grandes",
+            "1/4 De taza de jugo de naranja",
+            "1 Cucharadita de jugo de limón",
+            "1 Cucharada de aceite de oliva",
+            "2 Cucharadas de pasas",
+            "2 Cucharadas de nuez picada",
+            "1 Pizca de canela o sal"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "instrucciones": [
+            "Lavar, pelar y rallar finamente las zanahorias.",
+            "En un recipiente, mezclar el jugo de naranja, el jugo de limón y el aceite de oliva.",
+            "Agregar las zanahorias ralladas, las pasas y la nuez picada.",
+            "Incorporar una pizca de canela o sal y mezclar hasta integrar.",
+            "Refrigerar durante unos minutos antes de servir para disfrutarla fresca."
+        ],
+        "categoria": "Extras"
+    },
+    {
+        "nombre": "HUMMUS CREMOSO DE ZANAHORIA ASADA",
+        "imagen": "imagenes/hummus cremoso de zanahoria asada.png",
+        "ingredientes": [
+            "2 Zanahorias grandes",
+            "1 Taza de garbanzos cocidos",
+            "2 Cucharadas de tahini o ajonjolí",
+            "1 Diente de ajo",
+            "2 Cucharadas de jugo de limón",
+            "2 Cucharadas de aceite de oliva",
+            "1/2 Cucharadita de comino molido",
+            "1/4 De cucharadita de sal",
+            "2 Cucharadas de agua",
+            "Totopos, pan pita o palitos de apio para acompañar"
+        ],
+        "tiempo": 40,
+        "nivel": "Explorador",
+        "instrucciones": [
+            "Precalentar el horno a 200 °C.",
+            "Lavar, pelar y cortar las zanahorias en trozos. Colocarlas en una charola y hornear durante 25 minutos o hasta que estén suaves.",
+            "Colocar en la licuadora las zanahorias asadas, los garbanzos, el tahini o ajonjolí, el ajo, el jugo de limón, el aceite de oliva, el comino y la sal.",
+            "Licuar hasta obtener una mezcla cremosa. Agregar el agua poco a poco si es necesario para conseguir la consistencia deseada.",
+            "Servir el hummus en un recipiente y acompañar con totopos, pan pita o palitos de apio."
+        ],
+        "categoria": "Extras"
+    },
+    {
+        "nombre": "CHIPS CRUJIENTES DE ZANAHORIA AL HORNO",
+        "imagen": "imagenes/chips crujientes de zanahoria al horno.png",
+        "ingredientes": [
+            "3 Zanahorias grandes",
+            "1 Cucharada de aceite vegetal",
+            "1/2 Cucharadita de sal",
+            "1/2 Cucharadita de ajo en polvo o pimentón"
+        ],
+        "tiempo": 35,
+        "nivel": "Principiante",
+        "instrucciones": [
+            "Precalentar el horno a 180 °C.",
+            "Lavar y pelar las zanahorias. Cortarlas en rodajas muy finas o láminas largas con ayuda de un pelador.",
+            "Colocar las zanahorias en un recipiente y mezclarlas con el aceite, la sal y el ajo en polvo o pimentón.",
+            "Distribuir las zanahorias en una charola para horno, procurando que no queden amontonadas.",
+            "Hornear durante 20 a 30 minutos, revisando constantemente y volteando las piezas a la mitad de la cocción.",
+            "Retirar cuando estén crujientes y dejar enfriar unos minutos antes de servir."
+        ],
+        "categoria": "Extras"
+    },
+    {
+        "nombre": "TORTITAS DE ZANAHORIA Y ELOTE",
+        "imagen": "imagenes/tortitas de zanahoria y elote.png",
+        "ingredientes": [
+            "2 Zanahorias medianas ralladas",
+            "1 Taza de granos de elote cocidos",
+            "1 Huevo",
+            "1/4 De taza de harina de trigo o avena molida",
+            "2 Cucharadas de cebolla picada finamente",
+            "1/2 Cucharadita de sal",
+            "2 Cucharadas de aceite vegetal",
+            "1/4 De taza de crema para acompañar",
+            "Salsa verde al gusto"
+        ],
+        "tiempo": 25,
+        "nivel": "Explorador",
+        "instrucciones": [
+            "Lavar, pelar y rallar las zanahorias.",
+            "En un recipiente, mezclar las zanahorias ralladas, los granos de elote, el huevo, la harina o avena, la cebolla y la sal.",
+            "Calentar el aceite en una sartén a fuego medio.",
+            "Colocar cucharadas de la mezcla en la sartén y aplanar ligeramente para formar las tortitas.",
+            "Cocinar durante 3 a 4 minutos por cada lado, hasta que estén doradas y firmes.",
+            "Retirar las tortitas y colocarlas sobre papel absorbente si es necesario.",
+            "Servir calientes acompañadas de crema o salsa verde."
+        ],
+        "categoria": "Extras"
+    },
+    {
+        "nombre": "CRUDITÉS DE ZANAHORIA CON ADEREZO DE YOGUR Y HIERBAS",
+        "imagen": "imagenes/crudites de zanahoria con aderezo de yogur y hierbas.png",
+        "ingredientes": [
+            "3 Zanahorias grandes",
+            "1/2 Taza de yogur natural sin azúcar",
+            "1 Diente de ajo picado finamente",
+            "1 Cucharada de jugo de limón",
+            "1 Cucharada de eneldo o cilantro picado",
+            "1/4 De cucharadita de sal"
+        ],
+        "tiempo": 15,
+        "nivel": "Principiante",
+        "instrucciones": [
+            "Lavar, pelar y cortar las zanahorias en bastones o cintas largas utilizando un pelador.",
+            "En un recipiente, mezclar el yogur natural, el ajo, el jugo de limón, las hierbas y la sal.",
+            "Colocar el aderezo en un plato o recipiente para servir.",
+            "Acomodar las zanahorias sobre el aderezo o alrededor del recipiente.",
+            "Refrigerar hasta el momento de servir."
+        ],
+        "categoria": "Extras"
+    }
+    
 ]
