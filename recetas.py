@@ -840,7 +840,6 @@ recetas = [
         "categoria": "Bebidas",
         "subcategoria": ""
     },
-    [
     {
         "nombre": "ENSALADA RALLADA CÍTRICA CON PASAS Y NUEZ",
         "imagen": "imagenes/ensalada rallada citrica con pasas y nuez.png",
@@ -959,6 +958,156 @@ recetas = [
             "Refrigerar hasta el momento de servir."
         ],
         "categoria": "Extras"
+    },
+    {
+        "nombre": "CONEJO AL AJILLO TRADICIONAL",
+        "imagen": "imagenes/conejo al ajillo tradicional.png",
+        "ingredientes": [
+            "1 Conejo troceado (aproximadamente 1.2 kilogramos)",
+            "8 Dientes de ajo",
+            "3 Cucharadas de aceite de oliva",
+            "1/2 Taza de vino blanco o caldo de pollo",
+            "2 Hojas de laurel",
+            "1 Cucharadita de tomillo seco",
+            "1/2 Cucharadita de pimienta negra molida",
+            "1 Cucharadita de sal",
+            "1 Ramita de romero fresco"
+        ],
+        "tiempo": 60,
+        "nivel": "Intermedio",
+        "instrucciones": [
+            "Limpiar y secar las piezas de conejo. Sazonar con sal y pimienta por todos lados.",
+            "Calentar el aceite de oliva en una cazuela amplia y dorar las piezas de conejo por todos sus lados.",
+            "Agregar los dientes de ajo enteros o laminados y cocinar durante 2 minutos, evitando que se quemen.",
+            "Incorporar el laurel, el tomillo y el romero.",
+            "Verter el vino blanco o caldo y mezclar para integrar los sabores.",
+            "Tapar la cazuela y cocinar a fuego bajo durante 35 a 40 minutos, moviendo ocasionalmente, hasta que la carne esté tierna.",
+            "Comprobar que el conejo alcance una temperatura interna de 71 °C.",
+            "Retirar las hierbas y servir caliente acompañado de la salsa de ajo."
+        ],
+        "categoria": "Comida"
+    },
+    {
+        "nombre": "CONEJO EN SALSA VERDE CON PEPITAS",
+        "imagen": "imagenes/conejo en salsa verde con pepitas.png",
+        "ingredientes": [
+            "1 Conejo troceado (aproximadamente 1.2 kilogramos)",
+            "500 Gramos de tomatillo",
+            "2 Chiles serranos",
+            "1/2 Cebolla",
+            "3 Dientes de ajo",
+            "1/2 Taza de cilantro fresco",
+            "1/4 De taza de pepitas de calabaza tostadas",
+            "2 Cucharadas de aceite vegetal",
+            "2 Tazas de caldo de pollo",
+            "1/2 Cucharadita de comino molido",
+            "1 Cucharadita de sal"
+        ],
+        "tiempo": 75,
+        "nivel": "Experto",
+        "instrucciones": [
+            "Lavar los tomatillos y los chiles. Cocerlos en agua durante 8 minutos hasta que cambien ligeramente de color.",
+            "Licuar los tomatillos, los chiles, la cebolla, el ajo, el cilantro, las pepitas y el comino con una taza de caldo hasta obtener una salsa homogénea.",
+            "Calentar el aceite en una cazuela y dorar las piezas de conejo previamente sazonadas con sal.",
+            "Verter la salsa verde sobre el conejo y cocinar durante 5 minutos a fuego medio.",
+            "Agregar el resto del caldo, tapar y cocinar a fuego bajo durante 45 a 55 minutos, hasta que la carne esté tierna.",
+            "Verificar que el conejo alcance una temperatura interna de 71 °C.",
+            "Rectificar la sal y servir caliente, bañado con abundante salsa verde."
+        ],
+        "categoria": "Comida"
+    },
+    {
+        "nombre": "CONEJO EN ADOBO ROJO",
+        "imagen": "imagenes/conejo en adobo rojo.png",
+        "ingredientes": [
+            "1 Conejo troceado (aproximadamente 1.2 kilogramos)",
+            "4 Chiles guajillo secos",
+            "2 Chiles anchos secos",
+            "2 Dientes de ajo",
+            "1/2 Cebolla",
+            "1/2 Cucharadita de comino molido",
+            "2 Clavos de olor",
+            "1 Cucharadita de orégano seco",
+            "2 Cucharadas de vinagre de manzana",
+            "2 Tazas de caldo de pollo",
+            "2 Cucharadas de aceite vegetal",
+            "1 Cucharadita de sal"
+        ],
+        "tiempo": 85,
+        "nivel": "Experto",
+        "instrucciones": [
+            "Retirar los tallos y las semillas de los chiles. Hidratarlos en agua caliente durante 15 minutos hasta que estén suaves.",
+            "Licuar los chiles con el ajo, la cebolla, el comino, los clavos, el orégano, el vinagre y una taza de caldo hasta obtener una salsa espesa.",
+            "Colar el adobo para retirar los restos de piel y conseguir una textura más uniforme.",
+            "Sazonar las piezas de conejo con sal y cubrirlas con parte del adobo. Dejar marinar en refrigeración durante 30 minutos.",
+            "Calentar el aceite en una cazuela y dorar ligeramente las piezas de conejo.",
+            "Agregar el resto del adobo y la taza de caldo restante. Mezclar para cubrir la carne.",
+            "Tapar y cocinar a fuego bajo durante 45 a 55 minutos, hasta que la carne esté tierna y alcance los 71 °C en su interior.",
+            "Servir caliente acompañado de arroz o tortillas."
+        ],
+        "categoria": "Comida"
+    },
+    {
+        "nombre": "ESTOFADO DE CONEJO CON PAPAS Y ZANAHORIAS",
+        "imagen": "imagenes/estofado de conejo con papas y zanahorias.png",
+        "ingredientes": [
+            "1 Conejo troceado (aproximadamente 1.2 kilogramos)",
+            "3 Papas medianas cortadas en cubos",
+            "2 Zanahorias cortadas en rodajas",
+            "2 Tomates (jitomates) medianos picados",
+            "1/2 Cebolla picada",
+            "2 Dientes de ajo picados",
+            "3 Tazas de caldo de pollo",
+            "2 Cucharadas de aceite vegetal",
+            "2 Hojas de laurel",
+            "1/2 Cucharadita de pimienta negra molida",
+            "1 Cucharadita de sal"
+        ],
+        "tiempo": 80,
+        "nivel": "Explorador",
+        "instrucciones": [
+            "Lavar y cortar las papas y zanahorias en trozos medianos. Picar los tomates, la cebolla y el ajo.",
+            "Sazonar las piezas de conejo con sal y pimienta.",
+            "Calentar el aceite en una olla y dorar el conejo por todos sus lados. Retirar y reservar.",
+            "En la misma olla, sofreír la cebolla y el ajo durante 2 minutos.",
+            "Agregar los tomates picados y cocinar durante 5 minutos hasta formar una salsa.",
+            "Regresar el conejo a la olla y añadir el caldo y las hojas de laurel.",
+            "Tapar y cocinar a fuego bajo durante 40 minutos.",
+            "Incorporar las papas y las zanahorias y cocinar durante 20 minutos más, hasta que las verduras estén suaves y la carne alcance los 71 °C.",
+            "Rectificar la sal y servir caliente con suficiente caldo y verduras."
+        ],
+        "categoria": "Comida"
+    },
+    {
+        "nombre": "CONEJO A LA MOSTAZA Y HIERBAS",
+        "imagen": "imagenes/conejo a la mostaza y hierbas.png",
+        "ingredientes": [
+            "1 Conejo troceado (aproximadamente 1.2 kilogramos)",
+            "3 Cucharadas de mostaza Dijon o amarilla",
+            "1/2 Cebolla picada finamente",
+            "2 Dientes de ajo picados",
+            "1 Taza de caldo de pollo",
+            "1/2 Taza de crema",
+            "2 Cucharadas de aceite de oliva",
+            "1 Cucharadita de tomillo seco",
+            "1 Cucharada de jugo de limón",
+            "1/2 Cucharadita de pimienta negra molida",
+            "1 Cucharadita de sal"
+        ],
+        "tiempo": 65,
+        "nivel": "Explorador",
+        "instrucciones": [
+            "Sazonar las piezas de conejo con sal y pimienta.",
+            "Calentar el aceite de oliva en una sartén amplia y dorar el conejo por todos sus lados. Retirar y reservar.",
+            "En la misma sartén, sofreír la cebolla y el ajo hasta que estén suaves.",
+            "Agregar la mostaza, el tomillo y el caldo de pollo. Mezclar hasta integrar.",
+            "Regresar las piezas de conejo a la sartén, tapar y cocinar a fuego bajo durante 40 minutos.",
+            "Comprobar que la carne esté tierna y alcance una temperatura interna de 71 °C.",
+            "Incorporar la crema y el jugo de limón. Mezclar y cocinar durante 5 minutos más sin dejar que la salsa hierva intensamente.",
+            "Servir caliente y cubrir las piezas con la salsa de mostaza y hierbas."
+        ],
+        "categoria": "Comida"
     }
+]
     
 ]
