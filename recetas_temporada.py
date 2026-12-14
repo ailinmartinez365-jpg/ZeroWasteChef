@@ -424,7 +424,7 @@ temporada = [
         "nombre": "Granizado Frutal Casero",
         "categoria": "Verano",
         "imagen": "imagenes/granizado_frutal.png",
-        
+    },   
     {
         "nombre": "Lomo de Cerdo Glaseado con Ciruela y Manzana",
         "categoria": "Invierno",
